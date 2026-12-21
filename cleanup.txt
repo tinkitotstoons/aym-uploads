@@ -1,0 +1,11 @@
+# One finished outbox branch per line (upload recorded in claude/uploads/<channel>-upload-log.md). The cleanup-outbox workflow deletes them.
+outbox/aym-2026-12-15-short
+outbox/aym-2026-12-16-long
+outbox/aym-2026-12-17-short
+outbox/aym-2026-12-18-long
+outbox/aym-2026-12-18-short
+outbox/aym-2026-12-19-short
+outbox/aym-2026-12-20-long
+outbox/aym-2026-12-20-short
+outbox/aym-2026-12-21-long
+outbox/aym-2026-12-21-short
