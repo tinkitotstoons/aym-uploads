@@ -39,3 +39,5 @@ outbox/aym-2026-12-24-short
 outbox/aym-2026-12-26-short
 outbox/aym-2026-12-27-long
 outbox/aym-2026-12-23-long
+outbox/tt-2026-12-25-short
+outbox/tt-2026-12-25-long
