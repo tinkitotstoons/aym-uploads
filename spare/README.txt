@@ -1,0 +1,3 @@
+SPARE, do NOT upload automatically. 26 Dec 2026 Tinkitots long "Gol Gol Roti", second version made by the 24 Dec Long maker re-run (12:27 IST start; it did not see that the earlier session had already pushed outbox/tt-2026-12-26-long at ~15:05 IST).
+60 fps (C11), 960x540 render upscaled to 1080p, 364.7 s, Fable checker PASS round 2 (round 1 fixes: moon tilt-up at 4:03, cart wheel/cycle shots with faces, hook break cut into 4 shots + Moti spin-hop at 0:15, moral on the group).
+The slot is served by outbox/tt-2026-12-26-long (A10: one video per slot). Use this one only if the owner asks to swap. Delete this branch when 26 Dec is live.
