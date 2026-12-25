@@ -2,7 +2,7 @@
  "drive_file": "Bhow Bhow Moti.mp4",
  "thumb_file": "Bhow Bhow Moti thumbnail.jpg",
  "title": "Bhow Bhow Moti! Where Is His Bone? 🦴 Puppy Dog Song for Kids | Tinkitots #shorts",
- "description": "Gaana: Bhow bhow Moti, haddi kahan hai? 🦴 A funny puppy song in Hindi for little kids.\nSniff sniff! Moti the puppy has lost his bone. Is it under the khaat? No, no! Behind the big matka? No, no! Dadi points at the marigold pot... and up jumps Moti! Tinku and Chinki clap and dance along to this dog song for kids, one of our happy hindi rhymes for kids. Look slowly, look everywhere, and you will find it: \"Dheere dheere dhoondho, sab mil jaata hai!\"\nMusic and singing voices made with AI (computer voice).\n\n#TinkitotsGaane #DogSong #HindiRhymes",
+ "description": "Gaana: Bhow bhow Moti, haddi kahan hai? 🦴 A funny puppy song in Hindi for little kids.\nSniff sniff! Moti the puppy has lost his bone. Is it under the khaat? No, no! Behind the big matka? No, no! Dadi points at the marigold pot... and up jumps Moti! Tinku and Chinki clap and dance along to this dog song for kids, one of our happy hindi rhymes for kids. Look slowly, look everywhere, and you will find it: \"Dheere dheere dhoondho, sab mil jaata hai!\"\nMusic and singing voices made with AI (computer voice).\n\n#TinkitotsGaane #DogSong #DogSongForKids #PuppySong #BhowBhow #MotiKutta #BoneHunt #HideAndSeekSong #AnimalSongs #HindiRhymes #HindiRhymesForKids #KidsSongsHindi #NurseryRhymes #ToddlerSongs #Balgeet #KidsSongs #Tinkitots",
  "tags": [
   "dog song for kids",
   "puppy song",
@@ -17,6 +17,8 @@
   "kutta wala gana",
   "hide and seek song",
   "balgeet",
+  "animal songs for kids",
+  "toddler songs",
   "Tinkitots",
   "Shorts"
  ],
@@ -104,6 +106,18 @@
    "source": "WebSearch 25 Dec 2026 (Hindi kids rhymes / dog + puppy songs pages); vidIQ had 0 credits, YouTube suggestions not reachable from the cloud"
   },
   {
+   "tag": "animal songs for kids",
+   "volume": "category phrase of the topic",
+   "competition": "n/a",
+   "source": "WebSearch 25 Dec 2026 (Hindi kids rhymes / dog + puppy songs pages); vidIQ had 0 credits, YouTube suggestions not reachable from the cloud"
+  },
+  {
+   "tag": "toddler songs",
+   "volume": "broad phrase for the age group",
+   "competition": "n/a",
+   "source": "WebSearch 25 Dec 2026 (Hindi kids rhymes / dog + puppy songs pages); vidIQ had 0 credits, YouTube suggestions not reachable from the cloud"
+  },
+  {
    "tag": "Tinkitots",
    "volume": "channel name",
    "competition": "n/a",
@@ -149,5 +163,6 @@
  "loudness": "-14.0 LUFS / -1.5 dBTP",
  "checker": "PASS on the 3rd check (separate Opus 5.6 agents): R1 FAIL faces cropped at the matka, Moti's head through the charpai, waves off-frame -> shots re-rendered; R2 FAIL Chinki's feet sunk in a stepping stone -> stones set flush; then PASS",
  "sfx": "real CC0 Openverse 89 cues + quiet outdoor ambience + logo_sting.wav",
- "outbox": "aym-uploads:outbox/tt-2026-12-28-short"
+ "outbox": "aym-uploads:outbox/tt-2026-12-28-short",
+ "tags_chars": 281
 }
