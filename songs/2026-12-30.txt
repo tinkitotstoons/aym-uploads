@@ -1,0 +1,25 @@
+Title: 2026-12-30
+Series: Achhi Aadat (Wed 30 Dec Short; roadmap W2 "Namaste song"; no counting, no letters) | topic: Namaste Namaste — mehmaan aaye to haath jodo, muskurao | hook TT-H1
+Style: warm happy Hindi kids greeting song, sweet child lead voice with kids choir on the chorus, tabla and dholak groove, harmonium, bansuri flute, hand claps, gentle and bouncy, 100 bpm, singing starts on the first beat, about 30 seconds long (25-35 s)
+RaoMusic Custom mode, Title = 2026-12-30
+Lyrics:
+[Chorus]
+नमस्ते नमस्ते, हाथ जोड़ें
+नमस्ते नमस्ते, सबसे बोलें
+
+[Verse]
+दरवाज़े पर कौन आया?
+डाकिया चाचा चिट्ठी लाया!
+टिंकू बोला, "नमस्ते चाचा!"
+चिंकी छुपी दादी के पीछे
+अरे! मोती ने पंजे जोड़े
+चिंकी बोली, "नमस्ते चाचा!"
+
+[Chorus]
+नमस्ते नमस्ते, हाथ जोड़ें
+नमस्ते नमस्ते, सबसे बोलें
+
+[Outro]
+हाथ जोड़ो, मुस्कुराओ, सबका मन जीत जाओ
+Word count (sung): 55
+Note (EXTRA 25 Dec run, 07:10 IST): no owner song titled 2026-12-30 in RaoMusic; one generation tried (key tt-2026-12-30-short-v1) -> INSUFFICIENT_CREDITS (balance 0, nothing charged) -> computer-voice song (C5 fallback).
