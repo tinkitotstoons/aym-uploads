@@ -1,0 +1,132 @@
+{
+ "drive_file": "Chinki Kyun Ro Rahi Hai.mp4",
+ "thumb_file": "Chinki Kyun Ro Rahi Hai thumbnail.jpg",
+ "title": "Why Is Chinki Crying? 🎈 Balloon Song for Kids in Hindi | Tinkitots #kidssongs",
+ "description": "Gaana: Chinki Kyun Ro Rahi Hai?, a gentle Hindi song for kids about a lost balloon and friends who care. 🎈\nChinki's red balloon flies away and big tears come. Tinku makes funny faces, Moti brings her doll, flowers fall on her in the shade of the tree, Dadi gives her a warm hug, and then our little friend Pilu walks in with a new blue balloon! Sing along to this balloon song for kids and learn a kind lesson: when a friend is sad, sit close, hold their hand and say \"main hoon na\". Dost saath hon to aansu hansi ban jaate hain. Enjoy more Hindi rhymes for kids, kids songs Hindi and balgeet Hindi on Tinkitots!\n\n0:00 Why is Chinki crying?\n0:25 The red balloon flies away\n0:53 Chorus: aao aao, paas aao\n1:22 Tinku makes funny faces\n1:45 Moti brings the doll\n2:45 Flowers in the shade of the tree\n3:12 Dadi's warm hug\n4:03 Pilu brings a blue balloon!\n4:28 Chinki laughs again\n4:52 Be there for a sad friend\n5:42 Friends turn tears into smiles\n\nSong sung with a computer voice.\n\n#TinkitotsGaane #BalloonSong #HindiRhymes",
+ "tags": [
+  "balloon song for kids",
+  "balloon song hindi",
+  "gubbara song",
+  "lal gubbara",
+  "friendship song for kids",
+  "kindness song for kids",
+  "feelings song for kids",
+  "hindi rhymes for kids",
+  "kids songs hindi",
+  "balgeet hindi",
+  "hindi nursery rhymes",
+  "sad and happy song for kids",
+  "Tinkitots"
+ ],
+ "category_id": "1",
+ "playlists": [
+  "PLXRRIQcwW7X8",
+  "PLeQ-hmTzWfPc"
+ ],
+ "tags_research": [
+  {
+   "tag": "balloon song for kids",
+   "volume": "suggest: channel niche + title-system.md trigger words (Gubbara, Balloon, Dost); YouTube suggest host blocked in cloud; vidIQ not used (task prompt)",
+   "competition": "n/a",
+   "source": "suggest"
+  },
+  {
+   "tag": "balloon song hindi",
+   "volume": "suggest: channel niche + title-system.md trigger words (Gubbara, Balloon, Dost); YouTube suggest host blocked in cloud; vidIQ not used (task prompt)",
+   "competition": "n/a",
+   "source": "suggest"
+  },
+  {
+   "tag": "gubbara song",
+   "volume": "suggest: channel niche + title-system.md trigger words (Gubbara, Balloon, Dost); YouTube suggest host blocked in cloud; vidIQ not used (task prompt)",
+   "competition": "n/a",
+   "source": "suggest"
+  },
+  {
+   "tag": "lal gubbara",
+   "volume": "suggest: channel niche + title-system.md trigger words (Gubbara, Balloon, Dost); YouTube suggest host blocked in cloud; vidIQ not used (task prompt)",
+   "competition": "n/a",
+   "source": "suggest"
+  },
+  {
+   "tag": "friendship song for kids",
+   "volume": "suggest: channel niche + title-system.md trigger words (Gubbara, Balloon, Dost); YouTube suggest host blocked in cloud; vidIQ not used (task prompt)",
+   "competition": "n/a",
+   "source": "suggest"
+  },
+  {
+   "tag": "kindness song for kids",
+   "volume": "suggest: channel niche + title-system.md trigger words (Gubbara, Balloon, Dost); YouTube suggest host blocked in cloud; vidIQ not used (task prompt)",
+   "competition": "n/a",
+   "source": "suggest"
+  },
+  {
+   "tag": "feelings song for kids",
+   "volume": "suggest: channel niche + title-system.md trigger words (Gubbara, Balloon, Dost); YouTube suggest host blocked in cloud; vidIQ not used (task prompt)",
+   "competition": "n/a",
+   "source": "suggest"
+  },
+  {
+   "tag": "hindi rhymes for kids",
+   "volume": "suggest: channel niche + title-system.md trigger words (Gubbara, Balloon, Dost); YouTube suggest host blocked in cloud; vidIQ not used (task prompt)",
+   "competition": "n/a",
+   "source": "suggest"
+  },
+  {
+   "tag": "kids songs hindi",
+   "volume": "suggest: channel niche + title-system.md trigger words (Gubbara, Balloon, Dost); YouTube suggest host blocked in cloud; vidIQ not used (task prompt)",
+   "competition": "n/a",
+   "source": "suggest"
+  },
+  {
+   "tag": "balgeet hindi",
+   "volume": "suggest: channel niche + title-system.md trigger words (Gubbara, Balloon, Dost); YouTube suggest host blocked in cloud; vidIQ not used (task prompt)",
+   "competition": "n/a",
+   "source": "suggest"
+  },
+  {
+   "tag": "hindi nursery rhymes",
+   "volume": "suggest: channel niche + title-system.md trigger words (Gubbara, Balloon, Dost); YouTube suggest host blocked in cloud; vidIQ not used (task prompt)",
+   "competition": "n/a",
+   "source": "suggest"
+  },
+  {
+   "tag": "sad and happy song for kids",
+   "volume": "suggest: channel niche + title-system.md trigger words (Gubbara, Balloon, Dost); YouTube suggest host blocked in cloud; vidIQ not used (task prompt)",
+   "competition": "n/a",
+   "source": "suggest"
+  },
+  {
+   "tag": "Tinkitots",
+   "volume": "suggest: channel niche + title-system.md trigger words (Gubbara, Balloon, Dost); YouTube suggest host blocked in cloud; vidIQ not used (task prompt)",
+   "competition": "n/a",
+   "source": "suggest"
+  }
+ ],
+ "made_for_kids": true,
+ "series": "Gaana",
+ "title_format": "A",
+ "title_archetype": "A3 question (Why is Chinki crying?) + hero object (balloon) + song type",
+ "title_checklist": "pass",
+ "hook_formula": "TT-H2",
+ "hook_map": {
+  "interrupt": "0-1 s: Tinku, Chinki and Moti in the aangan already singing 'gubbara, gubbara, ud gaya re' (hook word 4x by 0:03), Tinku points up",
+  "promise": "2-8 s: tilt up to the red balloon high in the sky + 'Chinki kyun roti hai?': why is she sad, and will she smile again?",
+  "tension": "0:21 Moti's spin-hop surprise; 0:25 flash back: the string slips; tension closed only at 4:15 when Pilu brings the blue balloon and Chinki laughs",
+  "retention": "a new shot every 2-4 s; a new friend or place each verse (Tinku's faces, Moti + doll in the gali, flowers under the neem tree, Dadi's hug, Pilu); dance breaks every ~45-60 s"
+ },
+ "script_template": "2026-12-19",
+ "director_brief": "the warm relief of being comforted by friends: a sad face that slowly turns into a laugh",
+ "thumb_template": "T4",
+ "thumb_checklist": "pass",
+ "thumb_variants": [
+  "Chinki Kyun Ro Rahi Hai thumbnail.jpg (A, 'OH NO, BALLOON!')"
+ ],
+ "fps": 30,
+ "song": "computer-voice song (C5 fallback: no owner RaoMusic song '2026-12-27-long' at 23:40 IST 24 Dec) from songs/2026-12-27-long.txt, procedural marimba bed 104 bpm",
+ "length_note": "one song in 4 parts (8 verses, 5 choruses, outro) with 3 spoken joins + jingle + Kal gaayenge + subscribe line + logo sting",
+ "render_note": "rendered at 960x540 (s=0.5) and 30 fps, upscaled lanczos to 1920x1080: extra same-day run (owner 24 Dec 12:24 PM: make 24-27 Dec today), C11 30 fps exception so the slot is not missed",
+ "sfx": "real CC0 (Openverse) via video-sound-kit, 164 cues",
+ "length_s": 363.2,
+ "checker": "PASS round 2 (Fable, separate agent; round 1 FAIL: Tinku funny faces did not read -> re-shot 85-94 s)"
+}
