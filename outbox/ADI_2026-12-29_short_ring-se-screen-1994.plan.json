@@ -1,0 +1,228 @@
+{
+ "title": "Screen Trading Kaise Shuru Hui? 1994 Ki NSE Kahani #Shorts #NSE #ShareMarket #StockMarketHistory",
+ "description": "Screen trading kaise shuru hui? Share market history ki ek sachchi kahani, 40 second me: National Stock Exchange (NSE) par screen se trading kab aayi. (Internet trading baad me, saal 2000 me aayi.)\n\nPehle share bazaar ki trading ring me (open outcry) broker cheekhkar aur haath ke isharon se trade karte the. 1994 me National Stock Exchange (NSE) screen-based trading laya, aur 1995 me Bombay Stock Exchange (BSE) ka apna on-line system BOLT aaya. Aaj order computer milata hai: pehle behtar bhaav, phir jo order pehle aaya (price-time priority).\n\nAmulya Seekh: order shor se nahi, bhaav aur samay se milta hai.\n\nFacts + sources:\n• 3 November 1994: NSE ke Capital Market (equities) segment me trading shuru hui. Business Standard: https://www.business-standard.com/article/markets/nse-s-capital-market-segment-turns-21-115110300947_1.html\n• NSE ne fully automated screen based trading system (NEAT) shuru kiya; isse pehle trading open outcry se hoti thi; \"November 1994: CM segment goes live through VSAT\" (satellite); system \"strict price time priority\" par chalta hai. NSE, Indian Securities Market Review 2000, chapter 2: https://nsearchives.nseindia.com/web/sites/default/files/inline-files/ismr2000ch2.pdf\n• 14 March 1995: BSE On-Line Trading (BOLT) system shuru hua. BSE, History and Milestones: https://bseindia.com/static/about/History_Milestones.html\n• Video ki order kataar (₹100 / ₹101, 10:01-10:03) EXAMPLE hai, kalpanik.\n\nNote: yeh sirf itihaas hai, public record se. Kisi exchange ya share par koi rai nahi.\n\n▶ Poora video: Share Market Kya Hai? https://youtu.be/dvQyEnOvwU8\nNSE par screen trading kis saal shuru hui? Comment me saal likho 👇\n\nDisclaimer: Yeh video sirf shiksha ke liye hai. Hum SEBI-registered investment adviser ya research analyst nahi hain. Yeh nivesh ki salah ya kisi share ko kharidne-bechne ki recommendation nahi hai. Securities market me nivesh market risk ke adheen hai; nivesh se pehle SEBI-registered adviser se salah lein.\n\n#NSE #ShareMarket #StockMarketHistory #AmulyaDhanInvest #Shorts",
+ "tags": [
+  "nse kya hai",
+  "share market history in hindi",
+  "indian stock market history in hindi",
+  "stock market history in india",
+  "nse history",
+  "national stock exchange",
+  "national stock exchange kya hai",
+  "share market ka itihaas",
+  "screen trading kaise shuru hui",
+  "screen based trading",
+  "open outcry",
+  "trading ring",
+  "NSE",
+  "BSE",
+  "ShareMarket",
+  "Amulya Dhan Invest",
+  "Shorts"
+ ],
+ "tags_chars": 349,
+ "category_id": 27,
+ "playlists": [
+  "Share Market Shorts"
+ ],
+ "made_for_kids": false,
+ "language": "hi",
+ "schedule": "2026-12-29 6:00 PM",
+ "schedule_studio": {
+  "date": "29 Dec 2026",
+  "time": "6:00 PM",
+  "tz": "(GMT+0530) Local Time"
+ },
+ "thumb_file": "ADI_2026-12-29_short_ring-se-screen-1994_thumb.jpg",
+ "file": "ADI_2026-12-29_short_ring-se-screen-1994.mp4",
+ "slot": "2026-12-29 short",
+ "voice": "J = ElevenLabs clone \"Kanha\" (eleven_v4), S = Kokoro hf_beta 1.20",
+ "script_template": "2026-12-19",
+ "duration_s": 40.14,
+ "loudness": "-14.1 LUFS / -2.3 dBTP",
+ "outbox_branch": "outbox/adi-2026-12-29-short",
+ "script_agent": "Fable",
+ "tags_research": [
+  {
+   "tag": "nse kya hai",
+   "volume": "suggest: rank 1, 2 seed(s)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "share market history in hindi",
+   "volume": "suggest: rank 3, 1 seed(s)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "indian stock market history in hindi",
+   "volume": "suggest: rank 4, 1 seed(s)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "stock market history in india",
+   "volume": "suggest: rank 1, 1 seed(s)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "nse history",
+   "volume": "suggest: rank 1, 1 seed(s)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "national stock exchange",
+   "volume": "suggest: rank 1, 1 seed(s)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "national stock exchange kya hai",
+   "volume": "suggest: rank 4, 1 seed(s)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "share market ka itihaas",
+   "volume": "suggest: rank 1, 1 seed(s)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "screen trading kaise shuru hui",
+   "volume": "suggest: not listed (title phrase / channel / broad tag)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "screen based trading",
+   "volume": "suggest: rank 2, 1 seed(s)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "open outcry",
+   "volume": "suggest: not listed (title phrase / channel / broad tag)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "trading ring",
+   "volume": "suggest: not listed (title phrase / channel / broad tag)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "NSE",
+   "volume": "suggest: not listed (title phrase / channel / broad tag)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "BSE",
+   "volume": "suggest: not listed (title phrase / channel / broad tag)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "ShareMarket",
+   "volume": "suggest: not listed (title phrase / channel / broad tag)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "Amulya Dhan Invest",
+   "volume": "suggest: not listed (title phrase / channel / broad tag)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "Shorts",
+   "volume": "suggest: not listed (title phrase / channel / broad tag)",
+   "competition": null,
+   "source": "suggest"
+  }
+ ],
+ "tags_research_note": "vidIQ had 0 credits (resets 2 Jan 2027): YouTube search suggestions used (tag-rules.md step 2), rank = position in the suggestion list for its seed",
+ "pinned_comment": "NSE par screen trading kis saal shuru hui?",
+ "related_video": "https://youtu.be/dvQyEnOvwU8",
+ "hook_formula": "ADI-H1",
+ "hook_map": [
+  "interrupt 0-1 s: frame 0 = badge '1994 SE PEHLE' + 'SHARE CHEEKHKAR BIKTE THE?' with a shaking megaphone firing sound waves that break into pixels; S asks it as a question (0.6-2.5 s)",
+  "promise 2.8-5.9 s: J 'Ji haan. Yeh jaano, tabhi order samjhoge.' (fact confirmed + stake: your own order); 'AAPKA ORDER: KAUN MILATA HAI?' on screen from ~4.3 s",
+  "tension: 'who matches my order?' stays open through the ring (6.2-9.7 s), 1994 (9.9-14.2 s) and 1995 (14.4-17.0 s); S re-asks at 17.3 s; closed only at the twist 19.1-22.6 s (computer: price, then time)",
+  "retention 0-40 s: a new picture every line (megaphone waves, top-view ring with shout bursts and hand signals, CRT switching on, satellite beam to cities, date chip 1994 -> 1995, order queue re-sorting); two voices; dated facts with a source strip"
+ ],
+ "sections": {
+  "S1": "0.6-2.5 (line 0)",
+  "S2": "2.8-5.9 (line 1)",
+  "S3": "6.2-17.0 (lines 2-4)",
+  "S4": "17.3-22.6 (lines 5-6)",
+  "S5": "22.9-28.3 (line 7)",
+  "S6": "28.9-39.8 (lines 8-10)"
+ },
+ "title_options": [
+  {
+   "title": "1994: Jab Share Bazaar Ring Se Screen Par Aaya",
+   "archetype": "S-STORY",
+   "score": "8/10",
+   "notes": "Year + story, true to the video; but no typed search phrase in it and the 'year + Jab' shape is close to the 22 Dec title (item 2 and item 8 lost).",
+   "chars": 46,
+   "total_chars_with_hashtags": 92
+  },
+  {
+   "title": "Screen Trading Kaise Shuru Hui? 1994 Ki NSE Kahani",
+   "archetype": "S-QUES + story (HOW/Kaise + year)",
+   "score": "10/10",
+   "notes": "Search phrase 'screen trading kaise shuru hui' (checker round 1: 'online trading' today means internet trading, which began in 2000, so the title says 'Screen Trading') in the first 31 chars; number = 1994 (verified); curiosity gap closed at lines 3-6; no avoid-word; shape differs from the last 5; shares no word with the thumbnail headline.",
+   "chars": 50,
+   "total_chars_with_hashtags": 96
+  },
+  {
+   "title": "Aapka Order Kaun Match Karta Hai? Ring vs Screen",
+   "archetype": "S-MYTH/CONTRAST (A vs B)",
+   "score": "7/10",
+   "notes": "Good stake for today's viewer, but no number, weak search phrase, and 'Ring' is unclear without the video.",
+   "chars": 48,
+   "total_chars_with_hashtags": 94
+  }
+ ],
+ "title_archetype": "S-QUES + story (Kaise + year)",
+ "title_checklist": "pass: search phrase 'screen trading kaise shuru hui' (checker round 1: 'online trading' today means internet trading, which began in 2000, so the title says 'Screen Trading') first, one verified number (1994), one curiosity gap closed in the video, no avoid-word/advice/prediction, text 50 chars and total 96, hashtags #Shorts + 3 topic, shape differs from the last 5 titles (not '<year> Se Pehle Jab'), shares no word with the thumbnail headline; item 10 = public read-back after upload",
+ "thumb_template": "TH-E",
+ "thumb_checklist": "pass (year badge \"1994 SE PEHLE\" + headline SHARE CHEEKHKAR BIKTE THE? + pill \"Phir aayi SCREEN\" = 3 text blocks; ONE object with a state: megaphone at full shout, outer wave breaking into pixels; peach; pill bottom 1530 < 1536; no word shared with the title except none; differs from last 3 = mint pizza, sky kite, cream fuse; readable at 320 px)",
+ "director_brief": "Arre, pehle sach me cheekhna padta tha, aur aaj order computer milata hai: surprise, then calm clarity.",
+ "short_type": "d old market story",
+ "facts": [
+  {
+   "claim": "Trading in NSE's Capital Market (equities) segment began on 3 November 1994",
+   "source_url": "https://www.business-standard.com/article/markets/nse-s-capital-market-segment-turns-21-115110300947_1.html"
+  },
+  {
+   "claim": "NSE introduced a fully automated screen based trading system (NEAT); before that trading took place through open outcry; milestone table: 'November 1994: CM segment goes live through VSAT'; NSE = first exchange in the world to use satellite communication for trading",
+   "source_url": "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/ismr2000ch2.pdf"
+  },
+  {
+   "claim": "NSE's trading system matches orders on strict price time priority (best price first, then the earlier order)",
+   "source_url": "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/ismr2000ch2.pdf"
+  },
+  {
+   "claim": "BSE On-Line Trading (BOLT) system introduced on 14 March 1995; expanded nation-wide in 1997",
+   "source_url": "https://bseindia.com/static/about/History_Milestones.html"
+  },
+  {
+   "claim": "In the open outcry era brokers entered the BSE trading ring with badges and used hand signals; BSE introduced BOLT in 1995",
+   "source_url": "https://blog.dspim.com/from-trading-pits-to-trading-screens"
+  },
+  {
+   "claim": "Until the mid-1990s traders used open outcry; NSE started electronic trading in 1994 and used VSAT",
+   "source_url": "https://www.business-standard.com/amp/article/markets/electronic-trading-the-nse-trump-card-that-changed-stock-market-dynamics-119110701804_1.html"
+  }
+ ],
+ "music_seed": 29,
+ "checker": "round 1 FAIL (title said 'Online Trading': misleading, internet trading began 2000) -> title/description/tags fixed; round 2 PASS (Fable, separate agents, 25 Dec 2026)",
+ "sha256": "755849e97281ded56043f023c230fe61a322411e64bb6a23a74553cf318f7c6d"
+}
