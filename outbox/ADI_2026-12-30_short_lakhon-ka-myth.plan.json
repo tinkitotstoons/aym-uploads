@@ -1,0 +1,224 @@
+{
+ "title": "Share Kharidne Ke Liye Kitna Paisa Chahiye? Lakhon Ka Myth #Shorts #ShareMarket #StockMarket #NSE",
+ "description": "Share kharidne ke liye kitna paisa chahiye, kya sach me lakhon rupaye lagte hain? Share market minimum investment ka niyam, ek ₹500 ke note se samjhiye.\n\nKya samjhaya hai:\n• Cash (equity) market ke main board par sabse chhota order 1 share ka hota hai; alag se koi minimum rakam nahi hai. Yaani kam se kam kharch = us ek share ka daam + share market charges yaani share market fees (brokerage charges jahan lagta hai, sarkari tax jaise STT aur stamp duty, exchange/SEBI fees, GST; bechte samay DP charge).\n• Lekin pench: chhoti rakam se hissa bhi chhota hi banta hai; jo fees fixed hoti hai wo chhote order par percent me zyada bhaari hoti hai; aur jokhim percent me utna hi rehta hai, rakam chahe jo ho.\n• SME platform par niyam alag hai: wahan trading bade lot me hoti hai.\n\nAmulya Seekh: lakhon nahi, kharch aur jokhim ki samajh chahiye.\n\nEXAMPLE note: video ke saare numbers (share ka daam ₹120, fixed fees ₹15, −10%) EXAMPLE hain, kalpanik. Kisi asli company, broker ya app ki baat nahi hai. Yeh kisi rakam se nivesh shuru karne ka sujhav nahi hai.\n\nFacts + sources:\n• Lot size exchange decide karta hai; brokerage contract note me alag dikhta hai (NSE Capital Market Regulations 2.5.5, 3.6): https://archives.nseindia.com/global/content/regulations/NSECMregulations.pdf\n• Equity cash market me order 1 share ka bhi ho sakta hai, charges ke naam (brokerage, STT, transaction charges, SEBI charges, stamp duty, GST, DP charge): brokers ki public charge list aur investor-education pages (link nahi diye: hum kisi broker ko promote nahi karte).\n\n▶ Poora video: Share Market Kya Hai? https://youtu.be/dvQyEnOvwU8\n\nShare ka sabse chhota order kitne share ka hota hai? Comment me batao 👇\n\nDisclaimer: Yeh video sirf shiksha ke liye hai. Hum SEBI-registered investment adviser ya research analyst nahi hain. Yeh nivesh ki salah ya kisi share ko kharidne-bechne ki recommendation nahi hai. Securities market me nivesh market risk ke adheen hai; nivesh se pehle SEBI-registered adviser se salah lein.\n\n#ShareMarket #StockMarket #AmulyaDhanInvest #Shorts",
+ "tags": [
+  "share market minimum investment",
+  "share market me minimum investment",
+  "share market me kitne paise lagte hain",
+  "share kharidne ke liye kitna paisa chahiye",
+  "share market fees",
+  "brokerage charges",
+  "minimum order",
+  "share market for beginners in hindi",
+  "share market for beginners",
+  "share market charges",
+  "share market charges and taxes",
+  "share market ki jankari",
+  "ShareMarket",
+  "StockMarket",
+  "Investing",
+  "Amulya Dhan Invest",
+  "Shorts"
+ ],
+ "tags_chars": 423,
+ "category_id": 27,
+ "playlists": [
+  "Share Market Shorts"
+ ],
+ "made_for_kids": false,
+ "language": "hi",
+ "schedule": "2026-12-30 6:00 PM",
+ "schedule_studio": {
+  "date": "30 Dec 2026",
+  "time": "6:00 PM",
+  "tz": "(GMT+0530) Local Time"
+ },
+ "thumb_file": "ADI_2026-12-30_short_lakhon-ka-myth_thumb.jpg",
+ "file": "ADI_2026-12-30_short_lakhon-ka-myth.mp4",
+ "slot": "2026-12-30 short",
+ "voice": "J = ElevenLabs clone \"Kanha\" (eleven_v4), S = Kokoro hf_beta 1.20",
+ "script_template": "2026-12-19",
+ "duration_s": 42.52,
+ "loudness": "-14.3 LUFS / -2.1 dBTP",
+ "outbox_branch": "outbox/adi-2026-12-30-short",
+ "script_agent": "Fable",
+ "tags_research": [
+  {
+   "tag": "share market minimum investment",
+   "volume": "suggest: rank 1, 1 seed(s)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "share market me minimum investment",
+   "volume": "suggest: rank 3, 1 seed(s)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "share market me kitne paise lagte hain",
+   "volume": "suggest: rank 3, 1 seed(s)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "share kharidne ke liye kitna paisa chahiye",
+   "volume": "suggest: not listed (title phrase / channel / broad tag)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "share market fees",
+   "volume": "suggest: not listed (title phrase / channel / broad tag)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "brokerage charges",
+   "volume": "suggest: not listed (title phrase / channel / broad tag)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "minimum order",
+   "volume": "suggest: not listed (title phrase / channel / broad tag)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "share market for beginners in hindi",
+   "volume": "suggest: rank 2, 1 seed(s)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "share market for beginners",
+   "volume": "suggest: rank 1, 1 seed(s)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "share market charges",
+   "volume": "suggest: rank 1, 1 seed(s)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "share market charges and taxes",
+   "volume": "suggest: rank 2, 1 seed(s)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "share market ki jankari",
+   "volume": "suggest: rank 4, 1 seed(s)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "ShareMarket",
+   "volume": "suggest: not listed (title phrase / channel / broad tag)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "StockMarket",
+   "volume": "suggest: not listed (title phrase / channel / broad tag)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "Investing",
+   "volume": "suggest: not listed (title phrase / channel / broad tag)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "Amulya Dhan Invest",
+   "volume": "suggest: not listed (title phrase / channel / broad tag)",
+   "competition": null,
+   "source": "suggest"
+  },
+  {
+   "tag": "Shorts",
+   "volume": "suggest: not listed (title phrase / channel / broad tag)",
+   "competition": null,
+   "source": "suggest"
+  }
+ ],
+ "tags_research_note": "vidIQ had 0 credits (resets 2 Jan 2027): YouTube search suggestions used (tag-rules.md step 2), rank = position in the suggestion list for its seed",
+ "pinned_comment": "Share ka sabse chhota order kitne share ka hota hai?",
+ "related_video": "https://youtu.be/dvQyEnOvwU8",
+ "hook_formula": "ADI-H2",
+ "hook_map": [
+  "interrupt 0-1 s: frame 0 = generic code-drawn ₹500 note with a red ? badge under 'MOTI RAKAM ZAROORI?' on lavender ripples; S asks 'Stock kharidne ke liye lakhon chahiye kya?' (0.6-2.8 s)",
+  "promise 3.1-7.2 s: J 'Yeh myth hai' + stake 'par aadhi baat jaani, to hisaab galat lagega' (the other half is promised; half the note turns into a dashed outline)",
+  "tension: 'aadhi baat' stays open through the fact and the EXAMPLE (7.5-15.3 s); S re-opens at 15.6 s 'To pench kya hai?'; closed only at the twist 17.0-24.9 s (chhota hissa, fixed fees bhaari, jokhim percent me wahi)",
+  "retention 0-42 s: MYTH stamp, note splitting, quantity dial 100 -> 10 -> 1, tiffin with ₹120 base + two lids (TAX, FEES), turning screw, marble jar, weight on small vs wide cushion, two tanks dipping by the same percent; two voices; a change every 2-3 s"
+ ],
+ "sections": {
+  "S1": "0.6-2.8 (line 0)",
+  "S2": "3.1-7.2 (line 1)",
+  "S3": "7.5-15.3 (lines 2-3)",
+  "S4": "15.6-24.9 (lines 4-6)",
+  "S5": "25.2-30.6 (line 7)",
+  "S6": "31.3-42.2 (lines 8-10)"
+ },
+ "title_options": [
+  {
+   "title": "Share Kharidne Ke Liye Kitna Paisa Chahiye? Lakhon Ka Myth",
+   "archetype": "S-MYTH (named myth after the search question; not an equation)",
+   "score": "9/10",
+   "notes": "1 archetype ok; 2 exact search phrase 'share kharidne ke liye kitna paisa chahiye' in the first 43 chars; 3 curiosity gap (kitna?) closed at lines 2-3; 4 no number in the title (-1: the video's numbers are EXAMPLE only, so none is used); 5 SEBI-safe, no avoid-word; 6 length ok; 7 #Shorts + 3; 8 differs from the last 5 (no 'A = B? Myth vs Fact'); 9 thumbnail says 'MOTI RAKAM ZAROORI?' (other words); 10 = read back after upload",
+   "text_chars": 58,
+   "total_chars_with_hashtags": 99
+  },
+  {
+   "title": "Share Market Me Minimum Kitna Paisa Chahiye? ₹500 Ya Lakhon",
+   "archetype": "S-QUES + contrast number",
+   "score": "8/10",
+   "notes": "search phrase 'share market me minimum kitna paisa chahiye' first; ₹500 vs lakhon contrast; weaker: ₹500 in a title can read as a suggested amount (SEBI caution), and the myth frame is missing",
+   "text_chars": 59,
+   "total_chars_with_hashtags": 100
+  },
+  {
+   "title": "Minimum Investment in Share Market: 1 Share Ka Niyam",
+   "archetype": "S-DEF+ (rule + number)",
+   "score": "7/10",
+   "notes": "English search phrase 'minimum investment in share market' first; real number (1 share); weaker emotion, answer given away in the title, 'investment' word leans toward an invitation",
+   "text_chars": 52,
+   "total_chars_with_hashtags": 93
+  }
+ ],
+ "title_archetype": "S-MYTH (named myth after the search question)",
+ "title_checklist": "pass: exact search phrase in the first 43 chars, myth shape differs from the last 5 titles (no equation), no avoid-word or advice, text 58 chars, total 97, #Shorts + 3 topic hashtags, thumbnail uses other words; item 10 = public read-back after upload",
+ "thumb_template": "TH-C",
+ "thumb_checklist": "pass (claim MOTI RAKAM struck in red + ZAROORI?; green fact pill \"Minimum order: 1 share\" = 2 text blocks; ONE object with a state: tilted generic ₹500 note with a red ? badge; lavender with ripple rings, no door; pill bottom 1500 < 1536; words differ from the title; differs from last 3 = peach megaphone, mint pizza, sky kite; readable at 320 px)",
+ "director_brief": "Rakam chhoti ho sakti hai, par hisaab poora samajhna zaroori hai: relief, then a sober nod; never \"to shuru kar do\".",
+ "short_type": "c myth vs fact",
+ "facts": [
+  {
+   "claim": "In the equity cash market (main board) there is no minimum amount; any quantity can be bought, down to a single share, so the minimum outlay is one share's price plus charges",
+   "source_url": "https://www.kotaksecurities.com/share-market/how-much-money-is-needed-to-start-stock-trading-in-india"
+  },
+  {
+   "claim": "Main-board lot size is 1 share; SME platforms (BSE SME / NSE Emerge) trade in larger fixed lots (said in the description, not in the voice)",
+   "source_url": "https://equitiesindia.com/glossary/lot-size-equity"
+  },
+  {
+   "claim": "Market-lot multiples apply to derivatives; cash equity can be traded as a single share",
+   "source_url": "https://www.venturasecurities.com/share-market-glossary/market-lot/"
+  },
+  {
+   "claim": "The exchange sets the lot size for securities (Reg. 2.5.5); brokerage is charged separately and shown apart from the price on the contract note (Reg. 3.6)",
+   "source_url": "https://archives.nseindia.com/global/content/regulations/NSECMregulations.pdf"
+  },
+  {
+   "claim": "Charges on a delivery trade: brokerage (where charged), STT, exchange transaction charges, SEBI charges, stamp duty (buy side), GST; DP charge is a flat per-scrip amount on selling, irrespective of quantity (this is the 'fixed fees' of line 5; no rate is spoken, the on-screen ₹15 is an EXAMPLE)",
+   "source_url": "https://zerodha.com/charge-list"
+  }
+ ],
+ "music_seed": 30,
+ "checker": "round 1 FAIL (Rs 15 weight overlapped the Rs 12,000 figure at 20.3-22.1 s) -> weight moved, re-rendered; round 2 PASS (Fable, separate agents, 25 Dec 2026)",
+ "sha256": "a7defdb6779569acd3e07367d00144e7ccfab63b9f455fc3ef40e60aa4029faa"
+}
