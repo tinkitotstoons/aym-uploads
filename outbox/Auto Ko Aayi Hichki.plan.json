@@ -426,20 +426,15 @@
  "thumb_file": "Auto Ko Aayi Hichki thumbnail.jpg",
  "made_for_kids": true,
  "series": "Gaana",
- "remake_of": "outbox/tt-2026-12-29-long (Dadi Ki Lori, old rules)",
- "post": "2026-12-29 10:00 IST",
+ "remake_of": null,
+ "post": "2027-01-05 10:00 IST",
  "guests": "Auto Didi (new guest)",
- "skills": [
-  "animation-director",
-  "3d-scene-keywords",
-  "realistic-3d-scene",
-  "make-3d-look-real-v2",
-  "video-sound-kit",
-  "tinkitots-3d-cast",
-  "humanizer",
-  "youtube-thumbnail",
-  "video-check"
- ],
+ "skills": {
+  "animation-director": "direction sheet before any code: every hich lifts something, crouch before each hop, stretch and squash, garland and ears arrive late, one eased camera move per shot, quiet tree and water moment before the mela lights",
+  "3d-scene-keywords": "all eight used: procedural auto, wheel and stalls, shadow maps, instanced flowers, grass and mustard, reflecting river, glowing mela bulbs, particles (petals, straw, steam, drops, confetti), bloom and grade per place",
+  "realistic-3d-scene": "own drawn textures, cut-out leaves, instanced grass and flowers, soft shadows, mirrored river with moving ripples, haze on far hills, small bloom on the bulbs only",
+  "make-3d-look-real-v2": "its ten words were applied by hand to the five sets (no vehicle-scene script, no CC0 scans used): bevelled auto panels, layered props, contact shadows, one warm sun per place, film grade"
+ },
  "tags": [
   "auto rickshaw song",
   "auto wala gana",
