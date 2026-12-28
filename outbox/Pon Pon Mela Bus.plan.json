@@ -1,0 +1,331 @@
+{
+ "drive_file": "Pon Pon Mela Bus.mp4",
+ "thumb_file": "Pon Pon Mela Bus thumbnail.jpg",
+ "title": "Pon Pon Bus! Why Did It Stop? Hindi Bus Song for Kids | Tinkitots #shorts #bussong",
+ "description": "Gaana: Pon pon pon, bus taiyaar! 🚌 Tinku, Chinki and Moti's bus stops on the way to the mela. Why? A bouncy Hindi bus song about letting the little ones go first.\nTinku pushes, Chinki asks you to say \"pon pon pon\", Moti pulls the rope... and then a mother hen and her fluffy chicks walk across the road. Everyone waits, waves ta-ta, and the bus rolls off the bridge to the giant wheel.\nWhat little ones pick up: stop, look, and let the small ones cross first.\nSong and music made with AI tools.\n\n#bussong #ponponbus #melasong #kindness #Shorts #Tinkitots #KidsCartoon #HindiCartoon #CartoonForKids #HindiRhymes #NurseryRhymes #KidsSongs #KidsVideo #BacchonKeGane #Balgeet #BabySongs #CartoonVideo #3DCartoon #KidsAnimation #RhymesInHindi #HindiRhymesForKids #KidsLearning #ToddlerLearning #BabyCartoon #KidsEntertainment #BacchonKaCartoon #3DAnimation #LearnWithFun #CartoonHindi #AnimatedCartoon #KidsAnimatedSongs #3DAnimatedRhymes #3DRhymes #RhymesForKids #RhymesForBabies #HindiBalgeet #BabyVideos #ToddlerVideos #KidsFun #FunnyCartoon #CuteCartoon #ChildrenSongs #ChildrensMusic #SingAlong #DanceSongForKids #ActionSongs #FamilyFun #CartoonForChildren #KidsPoem #KidsCartoonVideo #NurseryRhymesInHindi #HindiKidsSongs #HindiCartoonVideo #CartoonSong #KidsRhymes #HindiPoem #HindiPoemForKids",
+ "topic_tags": [
+  "hindi bus song for kids",
+  "pon pon bus",
+  "mela song for kids",
+  "hen and chicks song hindi"
+ ],
+ "topic_hashtags": [
+  "#bussong",
+  "#ponponbus",
+  "#melasong",
+  "#kindness"
+ ],
+ "category_id": "1",
+ "playlists": [
+  "PLXRRIQcwW7X8"
+ ],
+ "series": "Gaana",
+ "viewer": "Child 2-6 who loves a big bus and saying \"pon pon\"; parent who wants a Hindi vehicle song with a kind habit in it",
+ "problem": "We are off to the mela and the bus stops; nobody knows why",
+ "promise": "Say pon pon and help the bus start; the parent gets a song that shows letting the little ones go first",
+ "hook_spoken": "पों पों पों, बस तैयार!",
+ "hook_text": "BUS KYUN RUK GAYI?",
+ "cta_goal": "action (ta-ta, pon pon) + tomorrow's song + subscribe line",
+ "script_scores": {
+  "hook": 9,
+  "viewer": 9,
+  "clear": 9,
+  "useful": 8,
+  "specific": 9,
+  "holds": 9,
+  "new": 8,
+  "cta": 8,
+  "subscriber": 8,
+  "overall": 9,
+  "joins_in": 9
+ },
+ "hook_formula": "TT-H1",
+ "thumb_template": "T1",
+ "story_type": "journey stopped, then kindness (let the little ones cross)",
+ "hero": "talking red-yellow village bus",
+ "music_style": "bhangra 110 bpm, tumbi + dhol (RaoMusic, made by the owner)",
+ "song": "owner-song",
+ "ask_viewer": [
+  11.9,
+  23.8
+ ],
+ "lesson": "पहले नन्हों को रास्ता दो",
+ "schedule": "28 Dec 2026, 10:00 IST (remake v2; time passed = publish)",
+ "outbox": "aym-uploads:outbox/tt-2026-12-28-short-v2",
+ "shots": [
+  [
+   0,
+   "bazaar street",
+   "bus bounces on the beat, Tinku and Chinki clap in the windscreen",
+   35
+  ],
+  [
+   3.65,
+   "bazaar street",
+   "Chinki leans out of the window, spins a pinwheel",
+   42
+  ],
+  [
+   6.86,
+   "river bridge",
+   "bus crosses the bridge, brakes, dips; a chick runs in front",
+   30
+  ],
+  [
+   9.41,
+   "green road",
+   "Tinku pushes with his back, shoes scrabble, slides down",
+   38
+  ],
+  [
+   11.76,
+   "green road",
+   "Chinki hops, asks the viewer, bus answers, chick pops up on the bumper",
+   42
+  ],
+  [
+   16.85,
+   "green road",
+   "Moti pulls the striped rope, slips, rolls; kids cheer in the bus",
+   24
+  ],
+  [
+   20.11,
+   "green road",
+   "hen and chicks walk across, Chinki crouches, Moti watches",
+   36
+  ],
+  [
+   23.71,
+   "green road",
+   "Tinku steps side to side, ta-ta with both hands, chick hops and flaps",
+   36
+  ],
+  [
+   28.91,
+   "green road",
+   "chicks flap on the grass, bus drives on, kids wave",
+   32
+  ],
+  [
+   31.82,
+   "mela",
+   "bhangra jump dance, kicks, Moti jumps",
+   30
+  ],
+  [
+   35.72,
+   "mela",
+   "Chinki and Tinku step aside, chick walks through",
+   36
+  ],
+  [
+   39.32,
+   "mela",
+   "Tinku rocks asleep, jumps up, waves; Chinki and Moti join",
+   42
+  ]
+ ],
+ "skills": {
+  "animation-director": "direction sheet: one joyful feeling, bus as moving hero, quiet stop before the hen surprise, key light on faces, sounds on every action",
+  "3d-scene-keywords": "1 shops, bus, bridge, wheel; 2 scanned stone, brick, wood with own roughness; 3 grass, leaves, crowd; 4 soft key shadow; 5 river; 6 bulbs and lamps; 7 confetti, dust, petals; 8 light bloom and grade",
+  "realistic-3d-scene": "own drawn textures, leaf cards on trees and bushes, 14,000 instanced grass tufts, soft shadows with cool shade, animated river, haze on far hills",
+  "make-3d-look-real-v2": "CC0 scans on road, paving, shop walls, bridge planks, trunks and stones, contact shadows (AO pass), film grade with vignette"
+ },
+ "tags": [
+  "hindi bus song for kids",
+  "pon pon bus",
+  "mela song for kids",
+  "hen and chicks song hindi",
+  "Tinkitots",
+  "Shorts",
+  "hindi cartoon",
+  "kids cartoon",
+  "cartoon for kids",
+  "hindi rhymes",
+  "nursery rhymes",
+  "nursery rhymes in hindi",
+  "kids songs",
+  "bacchon ke gane",
+  "bacchon ka cartoon",
+  "balgeet",
+  "cartoon video",
+  "baby songs",
+  "toddler learning",
+  "kids video",
+  "hindi rhymes for babies",
+  "cartoon video song",
+  "balgeet cartoon hindi",
+  "kids cartoon hindi",
+  "kids learning videos",
+  "hindi cartoon new",
+  "baby cartoon hindi"
+ ],
+ "made_for_kids": true,
+ "fps": 60,
+ "tags_chars": 490,
+ "tags_research": [
+  {
+   "tag": "hindi bus song for kids",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "pon pon bus",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "mela song for kids",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hen and chicks song hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "Tinkitots",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "Shorts",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "kids cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "cartoon for kids",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi rhymes",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "nursery rhymes",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "nursery rhymes in hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "kids songs",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "bacchon ke gane",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "bacchon ka cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "balgeet",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "cartoon video",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "baby songs",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "toddler learning",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "kids video",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi rhymes for babies",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "cartoon video song",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "balgeet cartoon hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "kids cartoon hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "kids learning videos",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi cartoon new",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "baby cartoon hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  }
+ ]
+}
