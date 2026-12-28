@@ -1,0 +1,693 @@
+{
+ "drive_file": "AYM_2026-12-30_long_khilauna-taali.mp4",
+ "thumb_file": "AYM_2026-12-30_long_khilauna-taali_thumb.jpg",
+ "title": "Sasta Gift Dekhkar Sab Hanse, Phir Dibba Khula #MoralStory",
+ "viewer": "24 साल का, पहली नौकरी; दोस्त की पार्टी में छोटा गिफ़्ट लेकर जाता है और बड़े डिब्बों के सामने झिझकता है",
+ "problem": "सबके सामने अपना गिफ़्ट सस्ता और छोटा लगना",
+ "promise": "अंत तक पता चलेगा कि डिब्बे में क्या था, और ज़ोया ने उसमें एक ख़राबी क्यों छोड़ी",
+ "hook_spoken": "इतना छोटा गिफ़्ट? कितने का है?",
+ "hook_text": "डिब्बे में क्या है?",
+ "cta_goal": "subscribe with a reason: अपनों को और समझना (question on the pill comes first)",
+ "script_scores": {
+  "hook": 9,
+  "viewer": 9,
+  "clear": 8,
+  "useful": 8,
+  "specific": 9,
+  "attention": 8,
+  "new": 9,
+  "cta": 8,
+  "subscriber": 8,
+  "overall": 9
+ },
+ "description": "Emotional kahani hindi: सबके सामने जब आपका गिफ़्ट सस्ता लगे, तब क्या? निखिल के जन्मदिन पर ज़ोया एक छोटा सा डिब्बा लाती है। दाम पूछा जाता है, वो कहती है बीस रुपये, और पूरी छत हँस पड़ती है। फिर डिब्बा खुलता है, और निखिल को वो चीज़ मिलती है जो उसने ख़ुद फेंक दी थी। ज़ोया ने उसमें एक ख़राबी जानबूझकर छोड़ी है, और उसकी वजह दोनों के बचपन में है।\n\nसीख: गिफ़्ट का दाम नहीं, उसमें लगा वक़्त देखिए। आज किसी अपने से कहिए: \"इसमें तुम्हारा बहुत वक़्त लगा होगा, शुक्रिया।\"\n\n0:00 डिब्बे में क्या है?\n0:10 बीस रुपये की टूटी चीज़\n0:27 बीस रातें, एक वर्कशॉप\n0:52 गिफ़्ट की दुकान में डर\n1:10 हम पहले दाम क्यों पूछते हैं\n1:24 डिब्बा खुला\n1:53 एक ताली\n2:33 सीख और आज का एक काम\n\nये कहानी और इसके सभी पात्र काल्पनिक हैं।\n\nआपको सबसे प्यारा गिफ़्ट किसने दिया? कमेंट में बताइए 👇\n\nऔर कहानी देखिए: https://youtu.be/GzPiRIbBaOE\n\n#EmotionalKahani #Dosti #BirthdayGift #AskYourMind #Psychology #PsychologyFacts #HumanPsychology #HumanBehaviour #PsychologyInHindi #HindiPsychology #MindFacts #HumanBehavior #PsychologyFactsInHindi #SelfImprovement #LifeLessons #MoralStories #MotivationalStory #HindiKahani #EmotionalIntelligence #Mindset #PersonalGrowth #Overthinking #BodyLanguage #RelationshipPsychology #Manovigyan #HumanMind #MindPower #BrainFacts #SubconsciousMind #SocialPsychology #PositivePsychology #BehaviouralPsychology #PsychologyTips #PsychologyTricks #MindsetMatters #GrowthMindset #SelfGrowth #SelfDevelopment #SelfAwareness #SelfConfidence #PositiveThinking #Mindfulness #DailyMotivation #Inspiration #InspirationalStory #LifeChangingStory #StoriesInHindi #StoryInHindi #HindiStories #ShortStoryInHindi #MoralStory #AnimatedStory #LifeAdvice #Relationships #Friendship #Emotions #MentalStrength #GoodHabits",
+ "topic_tags": [
+  "emotional kahani hindi",
+  "sasta gift kahani",
+  "dosti ki kahani",
+  "birthday gift story in hindi"
+ ],
+ "topic_hashtags": [
+  "#EmotionalKahani",
+  "#Dosti",
+  "#BirthdayGift"
+ ],
+ "category_id": 27,
+ "category": "Moral Story",
+ "playlists": [
+  "Moral Stories"
+ ],
+ "pinned_comment": "सबसे प्यारा गिफ़्ट किसने दिया? नाम और गिफ़्ट, दोनों लिखिए।",
+ "hook_formula": "AYM-H1",
+ "script_template": "2026-12-26",
+ "thumb_template": "T3",
+ "thumb_text": "SASTA GIFT, SAB HANSE! + DIBBE MEIN KYA THA?",
+ "title_options": [
+  "Sasta Gift Dekhkar Sab Hanse, Phir Dibba Khula #MoralStory",
+  "₹20 Ke Gift Par Sab Hanse, Phir Ek Taali Baji #MoralStory",
+  "Jo Khilauna Phenk Diya Tha, Wahi Gift Mein Mila #MoralStory"
+ ],
+ "search_phrase": "emotional kahani hindi",
+ "log_file": "AYM_LOG.md",
+ "voice": "cloned (n, boy = owner; girl = woman)",
+ "shots": [
+  [
+   0,
+   "terrace",
+   "mock",
+   1
+  ],
+  [
+   2.4,
+   "terrace",
+   "calm",
+   1
+  ],
+  [
+   4.2,
+   "terrace",
+   "ashamed",
+   1
+  ],
+  [
+   6.3,
+   "terrace",
+   "object",
+   1
+  ],
+  [
+   8.1,
+   "terrace",
+   "worry",
+   1
+  ],
+  [
+   10.3,
+   "lane",
+   "calm",
+   1
+  ],
+  [
+   11.9,
+   "lane",
+   "object",
+   1
+  ],
+  [
+   13.3,
+   "lane",
+   "shock",
+   1
+  ],
+  [
+   15.5,
+   "lane",
+   "shock",
+   1
+  ],
+  [
+   17.2,
+   "lane",
+   "worry",
+   1
+  ],
+  [
+   18.5,
+   "lane",
+   "object",
+   1
+  ],
+  [
+   19.7,
+   "lane",
+   "calm",
+   1
+  ],
+  [
+   21.2,
+   "lane",
+   "object",
+   1
+  ],
+  [
+   22.8,
+   "lane",
+   "relief",
+   1
+  ],
+  [
+   24.9,
+   "lane",
+   "calm",
+   1
+  ],
+  [
+   27.7,
+   "workshop",
+   "calm",
+   1
+  ],
+  [
+   30.2,
+   "workshop",
+   "focus",
+   1
+  ],
+  [
+   32.0,
+   "workshop",
+   "object",
+   1
+  ],
+  [
+   34.4,
+   "workshop",
+   "focus",
+   1
+  ],
+  [
+   37.2,
+   "workshop",
+   "object",
+   1
+  ],
+  [
+   39.5,
+   "workshop",
+   "sad",
+   1
+  ],
+  [
+   42.3,
+   "workshop",
+   "focus",
+   1
+  ],
+  [
+   44.9,
+   "workshop",
+   "happy",
+   1
+  ],
+  [
+   48.3,
+   "workshop",
+   "object",
+   1
+  ],
+  [
+   52.1,
+   "shop",
+   "happy",
+   1
+  ],
+  [
+   53.7,
+   "shop",
+   "object",
+   1
+  ],
+  [
+   55.2,
+   "shop",
+   "happy",
+   1
+  ],
+  [
+   57.6,
+   "shop",
+   "mock",
+   1
+  ],
+  [
+   59.7,
+   "shop",
+   "happy",
+   1
+  ],
+  [
+   62.2,
+   "shop",
+   "object",
+   1
+  ],
+  [
+   64.4,
+   "shop",
+   "worry",
+   1
+  ],
+  [
+   65.8,
+   "shop",
+   "object",
+   1
+  ],
+  [
+   67.8,
+   "shop",
+   "worry",
+   1
+  ],
+  [
+   70.3,
+   "terrace",
+   "ashamed",
+   1
+  ],
+  [
+   73.2,
+   "terrace",
+   "object",
+   1
+  ],
+  [
+   75.5,
+   "terrace",
+   "mock",
+   1
+  ],
+  [
+   79.2,
+   "terrace",
+   "object",
+   1
+  ],
+  [
+   81.0,
+   "terrace",
+   "object",
+   1
+  ],
+  [
+   84.4,
+   "terrace",
+   "soft",
+   1
+  ],
+  [
+   86.6,
+   "terrace",
+   "shock",
+   1
+  ],
+  [
+   88.6,
+   "terrace",
+   "shock",
+   1
+  ],
+  [
+   90.6,
+   "terrace",
+   "mock",
+   1
+  ],
+  [
+   92.7,
+   "terrace",
+   "ashamed",
+   1
+  ],
+  [
+   95.2,
+   "terrace",
+   "object",
+   1
+  ],
+  [
+   97.4,
+   "terrace",
+   "object",
+   1
+  ],
+  [
+   102.3,
+   "terrace",
+   "object",
+   1
+  ],
+  [
+   105.6,
+   "terrace",
+   "think",
+   1
+  ],
+  [
+   108.2,
+   "terrace",
+   "think",
+   1
+  ],
+  [
+   110.6,
+   "terrace",
+   "mock",
+   1
+  ],
+  [
+   113.8,
+   "terrace",
+   "hurt",
+   1
+  ],
+  [
+   116.0,
+   "terrace",
+   "relief",
+   1
+  ],
+  [
+   118.0,
+   "court",
+   "happy",
+   1
+  ],
+  [
+   120.4,
+   "court",
+   "object",
+   1
+  ],
+  [
+   122.3,
+   "court",
+   "happy",
+   1
+  ],
+  [
+   124.5,
+   "court",
+   "happy",
+   1
+  ],
+  [
+   127.7,
+   "terrace",
+   "relief",
+   1
+  ],
+  [
+   132.0,
+   "terrace",
+   "relief",
+   1
+  ],
+  [
+   134.0,
+   "terrace",
+   "cry",
+   1
+  ],
+  [
+   136.7,
+   "terrace",
+   "object",
+   1
+  ],
+  [
+   139.9,
+   "workshop",
+   "soft",
+   1
+  ],
+  [
+   144.3,
+   "terrace",
+   "ashamed",
+   1
+  ],
+  [
+   146.4,
+   "terrace",
+   "happy",
+   1
+  ],
+  [
+   149.4,
+   "terrace",
+   "happy",
+   1
+  ],
+  [
+   153.6,
+   "terrace",
+   "object",
+   1
+  ],
+  [
+   154.7,
+   "workshop",
+   "object",
+   1
+  ],
+  [
+   157.6,
+   "terrace",
+   "happy",
+   1
+  ],
+  [
+   160.2,
+   "terrace",
+   "object",
+   1
+  ],
+  [
+   162.7,
+   "terrace",
+   "soft",
+   1
+  ],
+  [
+   165.3,
+   "terrace",
+   "happy",
+   1
+  ],
+  [
+   167.5,
+   "terrace",
+   "soft",
+   1
+  ],
+  [
+   172.1,
+   "terrace",
+   "happy",
+   1
+  ],
+  [
+   175.4,
+   "terrace",
+   "happy",
+   1
+  ],
+  [
+   177.7,
+   "terrace",
+   "happy",
+   1
+  ]
+ ],
+ "section_timings": {
+  "cold": 0.0,
+  "start": 10.31,
+  "nights": 27.747,
+  "shop": 52.067,
+  "why": 70.297,
+  "open": 84.426,
+  "clap": 113.808,
+  "childhood": 118.048,
+  "outcome": 144.262,
+  "moral": 157.624,
+  "question": 172.065,
+  "cta": 175.435
+ },
+ "hook_map": {
+  "interrupt": "0-2 s: Monu points at the small box: 'इतना छोटा गिफ़्ट? कितने का है?' + on-screen line",
+  "promise": "6-10 s: what was in it and why she left one fault",
+  "tension": "the fault (opened 0:07, again 0:48; closed 1:57-2:12), what is in the box (closed 1:35)",
+  "retention": "frozen party at 1:12, worse laugh at 1:31, one clap at 1:57, whole terrace claps at 2:29"
+ },
+ "tags": [
+  "emotional kahani hindi",
+  "sasta gift kahani",
+  "dosti ki kahani",
+  "birthday gift story in hindi",
+  "AskYourMind",
+  "psychology",
+  "psychology facts",
+  "human psychology",
+  "human behaviour",
+  "psychology in hindi",
+  "psychology facts in hindi",
+  "human psychology in hindi",
+  "mind facts",
+  "self improvement",
+  "life lessons",
+  "moral stories in hindi",
+  "motivational story in hindi",
+  "body language",
+  "manovigyan",
+  "hindi kahani",
+  "moral story",
+  "motivational video hindi",
+  "psychology hindi",
+  "human psychology facts",
+  "mind facts hindi"
+ ],
+ "tags_chars": 498,
+ "tags_research": [
+  {
+   "tag": "emotional kahani hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "sasta gift kahani",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "dosti ki kahani",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "birthday gift story in hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "AskYourMind",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "psychology",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "psychology facts",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "human psychology",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "human behaviour",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "psychology in hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "psychology facts in hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "human psychology in hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "mind facts",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "self improvement",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "life lessons",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "moral stories in hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "motivational story in hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "body language",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "manovigyan",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi kahani",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "moral story",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "motivational video hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "psychology hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "human psychology facts",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "mind facts hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  }
+ ]
+}
