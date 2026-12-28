@@ -4,7 +4,7 @@
  yt.py check <aym|tt|adi> <short|long> <plan.json> [video.mp4] [compilation|alphabet]     PASS / FAIL list
 To change a rule: replace the old line here, raise VERSION, save claude/rules/yt.py. Never add history."""
 import sys, re, json, subprocess, datetime as dt
-VERSION = "2026-12-28h"
+VERSION = "2026-12-28i"
 D = "Mon Tue Wed Thu Fri Sat Sun".split()
 
 # ---------- numbers ----------
