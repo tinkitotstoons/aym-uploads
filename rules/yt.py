@@ -4,7 +4,7 @@
  yt.py check <aym|tt|adi> <short|long> <plan.json> [video.mp4] [compilation|alphabet]     PASS / FAIL list
 To change a rule: replace the old line here, raise VERSION, save claude/rules/yt.py. Never add history."""
 import sys, re, json, subprocess, datetime as dt
-VERSION = "2026-12-28i"
+VERSION = "2026-12-28j"
 D = "Mon Tue Wed Thu Fri Sat Sun".split()
 
 # ---------- numbers ----------
@@ -27,6 +27,8 @@ N = {
 }
 COMPILATION = ["2027-01-03", "2027-01-10", "2027-01-17", "2027-01-24"]
 BANNED = "#viral #viralvideo #trending #facts #hindi #humor #reels #shortvideo #youtubeshorts #ytshorts #shortsfeed #explore #chill".split()
+# Owner, 28 Dec 2026: these 4 stand at the end of EVERY title, long and Short; 46 more in the description = 50. Lists: category-tags.json.
+TITLE_TAGS = {"aym": "#psychology #motivation #lifelessons #mindset", "tt": "#kids #nurseryrhymes #kidssongs #cartoon", "adi": "#stockmarket #sharemarket #trading #nifty"}
 SEBI = r"guarantee|jackpot|multibagger|sure ?shot|double (your|paisa)|paisa double|target price|buy now|khareed lo|kharid lo|pakka munafa"
 
 # ---------- one-time notes: (from, to, channel, job, text); they stop showing by themselves ----------
@@ -57,14 +59,14 @@ MAKE = """MAKE (cloud, night; never open Studio, a browser or the PC; done by 11
 4c. SKILLS (owner, 26-27 Dec: "sabhi ka use kriye"): load and use every installed skill that fits a step, without asking: animation-director FIRST in every video (its direction sheet goes into brief.md before any code; its checklist on the stills and on a run of frames; its dark-background advice does not apply to tt and bright sets), 3d-scene-keywords, realistic-3d-scene and make-3d-look-real-v2 (sets; outside vehicle scenes use its references/ten-words.md by hand, scans through ph_prep.py), pixelfx-video (effects), video-sound-kit (real SFX), motion-design and animation-styles (motion, graphics), title-sequence-3d, humanizer (script wording), youtube-thumbnail, video-check (before hand-off). Name the ones used in the report.
 5. Look at stills before the full render. Start the render early, in the background, then wait with sleep.
 6. Topic fully finished with its lesson, then (0.4 s later) the red SUBSCRIBE button with tap + bell. Never a cliff-hanger.
-7. Fill tags (kit hashtags.py, or fill_tags.py), then `yt.py check`. FAIL = fix. (yt.py wins over the kit's check.py and rules.json.)
+7. HASHTAGS (owner, 28 Dec 2026, all channels): 4 fixed ones in every title, 50 in all, the most used of the niche. Write only the title's words; fill_tags.py (project docs claude/rules/fill_tags.py + category-tags.json, never the kit's hashtags.py) adds the 4, the tags and the hashtag line. Then `yt.py check`. FAIL = fix. (yt.py wins over the kit's check.py and rules.json.)
 8. ONE separate checker agent after EVERY video: contact sheet + one 3-second strip at 4 frames a second for every 15 s of video (at least three) + script + plan + check output + the contact sheets of the last 3 videos (kit repo sheets/). It judges, one line each: clearly different from the last 3 (place, colours, story, opening)? bodies really move? camera angles good, movement smooth and quick? interesting for this viewer all the way? story new, nothing repeated? clean, correct, honest? plus the card's CHECKER list. Then marks out of 10 for script, picture, camera, body movement and sound. It is told the owner's standard (27 Dec 2026: no "timepass" video, everything at the best level, no shortcoming accepted) and judges as a stranger who owes us nothing. For aym and tt it also compares the sheet with the New Year longs (aym-uploads main: rules/ny-2027-01-01.jpg): clearly plainer picture = FAIL. Any no, or any mark under 8 = FAIL → fix, max 2 rounds; still FAIL → no hand-off, report what is weak with the contact sheet (SendUserFile). PASS → save this video's contact sheet to sheets/<date>-<short|long>.jpg (keep the last 8).
 9. Hand-off: aym-uploads branch outbox/<aym|tt|adi>-<post date>-<short|long> with only <base>.mp4.partNN (split -b 45m -d), thumbnail, <base>.sha256, <base>.plan.json. Never an MP4 on main. Finished branches (upload logged) go into cleanup.txt.
 Plan keys: viewer, problem, promise, hook_spoken, hook_text, cta_goal, script_scores, shots (aym), skills (aym, tt), title, description, tags, topic_tags, topic_hashtags, category_id, playlists, pinned_comment (not tt), hook_formula, thumb_template, related_long (aym/adi Shorts)."""
 UPLOAD = """UPLOAD (PC, built-in browser; Chrome only if the pane cannot do it)
 0. NO FIXED PC HOURS (owner, 28 Dec 2026): upload and schedule at any hour, any day, whenever the PC is reachable. The 4:30 PM and 5:20 PM limits and the "re-check every 10 min" / "retry every 5 min" waits in task prompts no longer hold: runs come three times a day (about 11:30 AM, 4:30 PM, 9:30 PM), so nothing waits. Nothing to upload and no follow-up due → end at once, without opening a browser and without a notification. PC not reachable → try 3 times over 10 min, then leave it to the next run; only if the slot's public time comes before the next run, use the fallback (MASTER) and report. The PUBLIC times do not change: always the slot time of the card, never the time of the run.
 1. List outbox branches; take those not in claude/uploads/<aym|tt|adi>-upload-log.md. No branch → next run looks again; report a slot as empty only when its public time comes before the next run.
-2. Join parts, check SHA-256, `yt.py check`. Plan with < 460 tag characters → fill_tags.py first.
+2. Join parts, check SHA-256, `yt.py check`. A plan without the 4 fixed title hashtags or with a number other than 50 hashtags (made before 28 Dec 11 PM) → run fill_tags.py on it first and upload with its result; title too long → cut its words, keep the meaning.
 3. Confirm the channel name in Studio (accounts: MASTER). Wrong account → upload nothing. Never press "Create channel". Same title already there → never upload again.
 4. File: fetch inside the Studio page from raw.githubusercontent.com/tinkitotstoons/aym-uploads/<commit>/outbox/<file>, check SHA-256, set it on the "Filedata" input by DataTransfer; thumbnail the same way on #file-loader.
 5. Clear title, description and tags ("Delete all") before typing the plan's text. Playlists, language Hindi, category, thumbnail, kids setting. Never press Escape.
@@ -93,7 +95,7 @@ CARD = {
 - The plan lists it all: "shots": [[second, "place", "expression", number of texts on screen], ...]; yt.py check reads it.
 - Film lesson only now and then, our own words, no clip, still, song or lookalike; credit in the description.
 - Never: treatment advice, invented studies or percentages. Stories are called fictional in the description.
-- Title: long Hinglish, max 60 characters + 1 topic hashtag, one idea, person or result first, never a concept name. Short Hindi, starts with the moment, #Shorts + 1.
+- Title: words max 54 characters, then the 4 fixed hashtags. Long Hinglish, one idea, person or result first, never a concept name. Short Hindi, starts with the moment. #Shorts only in the description.
 - Thumbnail: one big face with clear emotion + up to 4 words that name the topic + one pill. Long Hinglish, Short Hindi. Readable at 320 px.
 - Playlists: category (+ Human Psychology if it is psychology); Short also "Human Psychology Shorts". Never create one.
 - A/B thumbnail tests are off until longs get about 4,000 impressions each.
@@ -119,7 +121,7 @@ CARD = {
 - Counting only in Monday's ginti long, letters only in Wednesday's alphabet long (and their twin Short). A festival on Mon/Wed moves its song one day earlier.
 - Every spoken line (lesson, "कल गाएँगे", subscribe): inside the owner's song; in a sing.py song the child voices of VOICE.
 - Rendered native (1920x1080 or 1080x1920) at 60 fps: never upscaled, never 30 fps. Short of time → a shorter video. Original words and tunes only, no film songs.
-- Title: English (Hindi words in Roman), hook first, ends "| Tinkitots" + 1-2 hashtags; Short #shorts.
+- Title: English (Hindi words in Roman), hook first, ends "| Tinkitots"; words max 59 characters with that, then the 4 fixed hashtags. #Shorts only in the description.
 - Thumbnail on every video, Short and long, is made ONLY the way of the 28 Dec ginti thumbnail (owner, 28 Dec 2026): own 3D scene from kit repo tinkitots-kit-: tinkitots-shorts-kit/studio/thumb3d/ (README there; examples ginti, lori), never a video frame or the old thumb.py. The method stays, the picture changes: new backdrop, colours, layout, characters and hero object each time. It must tell what happens in the video and be catchy. 1-2 characters, face at least 40% of the height, one hero object, different placement from the last 3. Words (owner, 28 Dec 2026): the old 1-3 word limit is gone; as many as the hook needs but not many (about 3-6), Hindi or English, big enough to read at 320 px.
 - Description starts "<Series>: …" and has "Song and music made with AI tools." (sing.py song: "... in our own voices.") Playlists: series + Gaane; festival + Tyohaar; compilations + "Hindi Rhymes Collection | Tinkitots".""",
  "adi": """AMULYA DHAN INVEST: Hinglish share market education, not for kids, category 27.
@@ -129,7 +131,7 @@ CARD = {
 - Opening: one scene, one number, a reversal by 0:15; long: one-sentence promise by 0:25, no list of parts. A new turn every ~60 s.
 - LOOK (owner, 26-27 Dec 2026): never a slide (plain background + text + cards). Every scene is a drawn place or object in motion; illustration and graphics carry the idea and the numbers sit inside them. No fixed colour rule: background, place and layout differ from the last 3 videos. The Paper Atlas format (faceless-shorts skill) is the one he called good.
 - Ending: "Amulya Seekh" one line → full disclaimer, spoken + on screen → "Amulya Dhan Invest ko subscribe kariye" + button. Too long → cut the middle, never these.
-- Title: search phrase first, max 100, ends with 3-4 market hashtags (Short: #Shorts + 3).
+- Title: search phrase first, words max 58 characters, then the 4 fixed hashtags. #Shorts only in the description.
 - Thumbnail: an illustration or graphic of the topic is the main thing (numbers and a background alone are not enough), 2-5 word headline, small round logo top right, a different pattern from the last 4 (thumbnail-framework.md).
 - Description: search phrase first, sources, chapters (long), full disclaimer (text: RULES.md), then hashtags.
 - Playlists: Shorts → "Share Market Shorts"; long → "Share Market Basics (Hindi)"; cases also "Market Case Studies".""",
@@ -169,8 +171,9 @@ def check(ch, kind, plan, video=None, mode=""):
     low = [h.lower() for h in H]; deva = bool(re.search(r"[\u0900-\u097F]", text)); S = kind == "short"
     F(0 < len(T) <= 100, "title empty or over 100 characters")
     F(not set(low + [h.lower() for h in hd]) & set(BANNED), "banned hashtag: %s" % (set(low + [h.lower() for h in hd]) & set(BANNED)))
-    F(("#shorts" in low) == S, "#Shorts belongs on Shorts only")
-    F(45 <= len(hd) <= 58 and len(H) + len(hd) <= 59, "hashtags: %d in description, %d with title (45-58, max 59)" % (len(hd), len(H) + len(hd)))
+    F(low == TITLE_TAGS[ch].split() and T.endswith(TITLE_TAGS[ch]), "title must end with exactly these 4 hashtags: " + TITLE_TAGS[ch])
+    F(("#shorts" in [h.lower() for h in hd]) == S, "#Shorts belongs in a Short's description only")
+    F(len(H) + len(hd) == 50 and len({h.lower() for h in H + hd}) == 50, "hashtags: %d in title + %d in description (must be 50 different ones)" % (len(H), len(hd)))
     n = sum(len(t) + (2 if " " in t else 0) for t in tags) + max(0, len(tags) - 1)
     F(460 <= n <= 499, "tags %d characters (460-499)" % n); F(not any("#" in t for t in tags), "# inside the tags")
     F(S or not any(t.lower() == "shorts" for t in tags), "tag 'shorts' on a long")
@@ -180,7 +183,7 @@ def check(ch, kind, plan, video=None, mode=""):
         k = P.get("skills") if isinstance(P.get("skills"), dict) else {}
         for x in ("animation-director", "3d-scene-keywords", "realistic-3d-scene", "make-3d-look-real-v2"): F(len(str(k.get(x) or "")) >= 40, "must-use skill missing in plan key skills (what it changed in this video): " + x)
     if ch == "aym":
-        F(len(H) == (2 if S else 1), "title needs %d hashtag(s)" % (2 if S else 1)); F(deva == S, "Short title in Hindi, long title in Roman letters")
+        F(deva == S, "Short title in Hindi, long title in Roman letters")
         if S: F(not re.match(r"(दिन [1१]|भाग|पार्ट|एपिसोड|फ़?ैक्ट|क्या आप जानते|\d+ )", text), "Short title starts with a label or number")
         else: F(len(text) <= 60 and ": " not in text and "|" not in text, "long title: max 60 characters, one idea"); F(not re.search(r"(?i)manovigyan|effect in hindi|fallacy|^ky[ou]n ", text), "concept title")
     if ch == "aym" and str(dt.date.today()) >= "2026-12-28":
@@ -189,7 +192,7 @@ def check(ch, kind, plan, video=None, mode=""):
             F(len({x[1] for x in q}) >= (3 if S else 5), "too few places: %d" % len({x[1] for x in q})); F(len({x[2] for x in q}) >= 4, "fewer than 4 expressions")
             F(all(x[3] <= 1 for x in q), "more than one text on screen"); F(q[0][0] == 0 and all(b[0] - a[0] <= 6 for a, b in zip(q, q[1:])), "a shot is longer than 6 s")
             if video: F(probe(video)[0] - q[-1][0] <= 8, "last shot is longer than 8 s")
-    if ch == "tt": F("tinkitots" in T.lower() and len(H) <= 5, "title needs 'Tinkitots', max 5 hashtags"); F(re.search("(?i)made with ai", desc), "AI-music line missing")
+    if ch == "tt": F("tinkitots" in T.lower(), "title needs 'Tinkitots'"); F(re.search("(?i)made with ai", desc), "AI-music line missing")
     if ch == "tt" and str(dt.date.today()) >= "2026-12-27":
         q = P.get("shots") or []; F(q, "plan key missing: shots [[second, place, what the cast does, largest face % of frame height], ...]")
         for k in ("story_type", "hero", "music_style"): F(P.get(k), "plan key missing: " + k)
@@ -204,7 +207,7 @@ def check(ch, kind, plan, video=None, mode=""):
             F(not vg(q[0]), "opens on the village hut")
             F(sum(b[0] - a[0] for a, b in zip(q, q[1:]) if vg(a)) * 3 <= max(q[-1][0], 1), "village set fills more than a third")
     if ch == "adi":
-        F((4 if S else 3) <= len(H) <= 4, "title ends with 3-4 market hashtags"); F("disclaimer" in desc.lower() and "SEBI" in desc, "disclaimer missing")
+        F("disclaimer" in desc.lower() and "SEBI" in desc, "disclaimer missing")
         m = re.search(SEBI, T + " " + desc, re.I); m and print("note: SEBI word '%s' found; fine only as a warning, never as a promise" % m.group())
     if video:
         d, mb, w, h, fps, lufs, pk = probe(video); lo, hi = c[kind]
