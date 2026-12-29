@@ -1,0 +1,695 @@
+{
+ "viewer": "Child of 3-5 who runs away from sitting with अ आ इ ई; parent who wants the Hindi swar learnt in order without a fight",
+ "problem": "Learning अ आ इ ई means sitting still, so the child runs away from it",
+ "promise": "Run with Tinku, Chinki and a red kite and catch every Hindi swar, अ to अः in order, before the school bell",
+ "hook_spoken": "पकड़ो पकड़ो, अक्षर भागे",
+ "hook_text": "अ आ इ ई उड़ गए! पकड़ो!",
+ "cta_goal": "say the first letter of things you see, then subscribe to meet Mitthu tomorrow",
+ "script_scores": {
+  "hook": 9,
+  "fits_viewer": 9,
+  "clear": 9,
+  "useful": 9,
+  "specific": 9,
+  "holds_attention": 9,
+  "new": 8,
+  "cta": 8,
+  "makes_subscriber": 8,
+  "overall": 9,
+  "would_a_3_year_old_join_in": 9
+ },
+ "title": "Pakdo Pakdo! Catch A Aa I Ee | Hindi Swar Song | Tinkitots #kids #nurseryrhymes #kidssongs #cartoon",
+ "title_format": "A",
+ "title_archetype": "A7+A2",
+ "title_options": [
+  "Pakdo Pakdo! Catch A Aa I Ee | Hindi Swar Song | Tinkitots",
+  "Pakdo Pakdo! A Aa I Ee Ud Gaye | Swar Song | Tinkitots",
+  "Catch the A Aa I Ee! Flying Hindi Swar Song | Tinkitots"
+ ],
+ "description": "Seekho: Pakdo Pakdo! A Hindi swar song where the letters A Aa I Ee fly off the school gate and children learn all the Hindi vowels in order, from अ to अः.\n\nTinku, Chinki and Moti run after a big red kite and hang every letter on its long tail. अ is on an anar, आ is up on an aam, and one letter is hiding under Tinku's own heel!\nWhen the wind stops, the kite falls down. How will they get back before the bell? And who has been carrying the last letter all along?\nWhat your child learns: the Hindi swar in the right order, words that start with them, and a game to play anywhere: say the first letter of whatever you see.\nSing and move along: grab the air, jump, hoot like an owl, hold your heel, run and sing the letters.\nSong and music made with AI tools.\n\n#hindiswar #aseanar #Tinkitots #Animation #Baby #3DAnimation #KidsVideo #KidsLearning #Children #CartoonVideo #FunnyCartoon #KidsCartoon #PreschoolLearning #BabySongs #KidsAnimation #HindiCartoon #KidsSong #FamilyFun #Preschool #ToddlerSongs #KidsEntertainment #ToddlerLearning #Poem #KidsFun #Toddlers #CartoonForKids #KidsEducation #3DCartoon #BabyVideos #Rhymes #SingAlong #KidsMusic #PreschoolSongs #ForKids #FunLearning #HindiRhymes #ChildrenSongs #KidsRhymes #AnimatedCartoon #ChildrensMusic #LearnWithFun #SongsForKids #HindiPoem #Balgeet #RhymesForKids #BabyCartoon",
+ "topic_tags": [
+  "hindi swar song",
+  "a aa i ee song",
+  "a se anar",
+  "hindi varnamala for kids"
+ ],
+ "topic_hashtags": [
+  "#hindiswar",
+  "#aseanar"
+ ],
+ "hook_formula": "TT-H6",
+ "thumb_idea": "Chinki's laughing face low left, about 45% of the height, one hand stretched up to catch अ; the red smiling kite big top right with आ इ ई on its tail, two empty hooks; mint-to-sky backdrop with a coral gate corner. Words: अ आ इ ई उड़ गए! पकड़ो!",
+ "thumb_words": "अ आ इ ई उड़ गए! पकड़ो!",
+ "category_id": "27",
+ "playlists": [
+  "PLEnqXatwuqSU",
+  "PLXRRIQcwW7X8"
+ ],
+ "playlist_names": [
+  "Seekho",
+  "Gaane"
+ ],
+ "series": "Seekho",
+ "song": "owner-song",
+ "music_style": "bouncy playful folk pop, 104 bpm, C major, kids lead and chorus",
+ "hero": "big red smiling kite whose tail fills up with the letters",
+ "story_type": "chase and collect: 13 lost letters before the bell, wind stops, the child reads the leaves, last one on Moti's back",
+ "lesson": "जो भी चीज़ देखो, उसका पहला अक्षर बोलो",
+ "ask_viewer_lines": [
+  9,
+  14,
+  20,
+  32,
+  43,
+  48,
+  51,
+  52
+ ],
+ "guests": "Teacher Didi (new), Painter Kaka (silent), owl, sheep",
+ "made_for_kids": true,
+ "post": "2027-01-06 10:00 IST",
+ "replaces": "episodes/2026-12-30-varnamala-long",
+ "shots": [
+  [
+   0,
+   "school gate",
+   "dance move 1: tiptoe grabs at flying letters",
+   37
+  ],
+  [
+   2.3,
+   "school gate",
+   "dance move 2: high-knee run toward us, finger up, Moti gallops",
+   35
+  ],
+  [
+   4.6,
+   "school gate",
+   "dance move 3: arms like a kite tail, hips swing",
+   38
+  ],
+  [
+   8.9,
+   "school gate",
+   "dance move 4: pull a bell rope down, jump up",
+   37
+  ],
+  [
+   12.2,
+   "school gate",
+   "Tinku slides on his heels, the kite pulls the string",
+   34
+  ],
+  [
+   15.0,
+   "school gate",
+   "the kite lifts Tinku one hop, his legs cycle, he lands",
+   37
+  ],
+  [
+   17.3,
+   "school gate",
+   "Chinki finds the empty hooks, hands to her cheeks",
+   37
+  ],
+  [
+   19.6,
+   "school gate",
+   "Chinki draws a whirl and turns, Moti chases his tail",
+   37
+  ],
+  [
+   24.4,
+   "school gate",
+   "Teacher Didi asks us to grab the air, all three copy her",
+   36
+  ],
+  [
+   31.1,
+   "fruit orchard",
+   "kids run in under the trees, clap and point up",
+   35
+  ],
+  [
+   33.6,
+   "fruit orchard",
+   "Chinki tugs अ off the pomegranate branch and tumbles into the grass",
+   37
+  ],
+  [
+   36.0,
+   "fruit orchard",
+   "Tinku hops and stretches for आ on the mango",
+   31
+  ],
+  [
+   38.2,
+   "fruit orchard",
+   "he misses, drops to his heels and shakes his head",
+   42
+  ],
+  [
+   42.3,
+   "fruit orchard",
+   "all three bend and jump on hup with us",
+   38
+  ],
+  [
+   48.8,
+   "fruit orchard",
+   "Tinku catches आ in the air and hugs it",
+   36
+  ],
+  [
+   51.4,
+   "fruit orchard",
+   "Chinki sniffs a tamarind, her whole face scrunches; अः lands on Moti's back",
+   38
+  ],
+  [
+   53.6,
+   "sugarcane field",
+   "Tinku walks through the cane and measures the tallest one",
+   29
+  ],
+  [
+   56.0,
+   "sugarcane field",
+   "Tinku pulls the cane down, Chinki plucks ई off the tip",
+   37
+  ],
+  [
+   58.2,
+   "sugarcane field",
+   "Chinki creeps to the glowing hollow",
+   30
+  ],
+  [
+   60.6,
+   "sugarcane field",
+   "Chinki calls hoo hoo and cups her ear",
+   32
+  ],
+  [
+   66.2,
+   "sugarcane field",
+   "the owl opens its wings with उ, Chinki spreads her arms",
+   37
+  ],
+  [
+   70.6,
+   "sugarcane field",
+   "Chinki pops up out of the sheep's wool with ऊ",
+   32
+  ],
+  [
+   73.9,
+   "sugarcane field",
+   "Tinku snores on the sheep, slides off and jumps up",
+   36
+  ],
+  [
+   76.3,
+   "sugarcane field",
+   "dance move 1 by the flower hedge",
+   37
+  ],
+  [
+   78.6,
+   "sugarcane field",
+   "dance move 2, high-knee run",
+   37
+  ],
+  [
+   81.0,
+   "sugarcane field",
+   "dance move 3 with the sheep",
+   38
+  ],
+  [
+   85.5,
+   "sugarcane field",
+   "dance move 4, then all run off to the lane",
+   28
+  ],
+  [
+   92.2,
+   "craft lane",
+   "kids tiptoe up to the painting of the rishi",
+   37
+  ],
+  [
+   94.7,
+   "craft lane",
+   "hands together, a bow, Chinki lifts ऋ off",
+   37
+  ],
+  [
+   96.9,
+   "craft lane",
+   "Tinku walks, his foot knocks, he looks round",
+   37
+  ],
+  [
+   99.2,
+   "craft lane",
+   "Tinku peeps into the clay pots",
+   33
+  ],
+  [
+   103.5,
+   "craft lane",
+   "Chinki lifts her own heel and points at Tinku's foot",
+   36
+  ],
+  [
+   107.1,
+   "craft lane",
+   "close on Tinku holding his foot, ए glows under his heel, he looks round for it",
+   36
+  ],
+  [
+   110.1,
+   "craft lane",
+   "Tinku pulls ए off his heel, spins and bumps down on a sack",
+   36
+  ],
+  [
+   113.1,
+   "craft lane",
+   "ऐ slides onto the painter's glasses, he laughs",
+   37
+  ],
+  [
+   115.5,
+   "craft lane",
+   "Tinku runs round the okhli after ओ and catches it",
+   29
+  ],
+  [
+   117.8,
+   "craft lane",
+   "the mallet with औ pecks Chinki's cheek",
+   35
+  ],
+  [
+   122.0,
+   "craft lane",
+   "the wind stops, the kite sinks, Chinki catches it",
+   36
+  ],
+  [
+   124.5,
+   "craft lane",
+   "kids kneel and stroke the kite, Moti sits with them",
+   37
+  ],
+  [
+   127.1,
+   "craft lane",
+   "try 1: Tinku runs, the kite hops like a frog, he tumbles",
+   37
+  ],
+  [
+   130.7,
+   "craft lane",
+   "try 2: Chinki throws, the kite drops over Moti",
+   28
+  ],
+  [
+   133.9,
+   "sugarcane field",
+   "Chinki sees the cane leaves move, jumps up and points",
+   38
+  ],
+  [
+   136.2,
+   "sugarcane field",
+   "both carry the kite into the wind",
+   35
+  ],
+  [
+   139.7,
+   "sugarcane field",
+   "try 3: all run at the camera",
+   36
+  ],
+  [
+   145.1,
+   "sugarcane field",
+   "the kite rises, Tinku leans back and laughs",
+   34
+  ],
+  [
+   147.7,
+   "sugarcane field",
+   "the kite climbs past the clouds with 11 letters",
+   37
+  ],
+  [
+   150.0,
+   "school gate",
+   "Chinki runs in and picks अं from the grapes",
+   35
+  ],
+  [
+   152.4,
+   "school gate",
+   "kids run in under the row of letters, one hook is empty",
+   32
+  ],
+  [
+   154.9,
+   "school gate",
+   "Didi asks us; kids and Moti turn left and right",
+   37
+  ],
+  [
+   160.1,
+   "school gate",
+   "closer: Tinku, Chinki and Moti search left and right, अः is on the back of Moti",
+   37
+  ],
+  [
+   162.0,
+   "school gate",
+   "Chinki spins round, jumps and lifts अः high",
+   36
+  ],
+  [
+   164.2,
+   "school gate",
+   "Tinku wags like Moti and falls down laughing",
+   35
+  ],
+  [
+   168.0,
+   "school gate",
+   "one hop for each letter, अ to ऋ fly to the arch",
+   34
+  ],
+  [
+   173.5,
+   "school gate",
+   "close-up: Tinku, Chinki and Moti hop and point while the child sings the letters",
+   38
+  ],
+  [
+   174.9,
+   "school gate",
+   "one hop for each letter, ए to अः fly to the arch",
+   35
+  ],
+  [
+   179.4,
+   "school gate",
+   "dance move 1 in confetti",
+   37
+  ],
+  [
+   181.8,
+   "school gate",
+   "dance move 2 under the full arch",
+   27
+  ],
+  [
+   184.0,
+   "school gate",
+   "both pull the rope, the bell swings",
+   25
+  ],
+  [
+   186.2,
+   "school gate",
+   "dance move 3 with a spin and a star jump",
+   30
+  ],
+  [
+   188.9,
+   "school gate",
+   "low camera: both children pull the bell rope, the bell rings above the full arch",
+   30
+  ],
+  [
+   191.2,
+   "school gate",
+   "close on both hands on the rope, faces laughing",
+   34
+  ],
+  [
+   193.5,
+   "school gate",
+   "dance move 3 again: spin, star jump and freeze",
+   30
+  ],
+  [
+   197.4,
+   "school gate",
+   "Didi shows anar and aam, kids point at things",
+   30
+  ],
+  [
+   202.9,
+   "fruit orchard",
+   "Tinku tilts his head like a parrot, a feather falls on Moti",
+   40
+  ],
+  [
+   204.8,
+   "fruit orchard",
+   "Chinki waves and taps the air, all hug and wave",
+   32
+  ],
+  [
+   208.0,
+   "logo",
+   "Tinkitots logo and subscribe button",
+   0
+  ]
+ ],
+ "ask_viewer": [
+  24.4,
+  42.3,
+  60.6,
+  103.5,
+  139.7,
+  154.9,
+  168.0,
+  174.9
+ ],
+ "song_note": "the owner's own song: he asked for it on 29 Dec 2026 with his ElevenLabs credits (Music v2.5, these lyrics, kids voices); the letter lines are our clone child voices, one letter per beat, because the take skipped a letter",
+ "length_note": "3:32 with 4 s logo sting",
+ "remake_of": "outbox/tt-2026-12-30-long (Varnamala, old rules)",
+ "thumb_template": "T2",
+ "drive_file": "Pakdo Pakdo Swar Patang.mp4",
+ "thumb_file": "Pakdo Pakdo Swar Patang thumbnail.jpg",
+ "skills": {
+  "animation-director": "direction sheet in brief.md: one source of joy, quiet beat (37-38) before the peak (44-45), crouch before every jump, tail and ribbons late, every one-frame pose change blended over 0.2 s, camera curve chosen per line",
+  "3d-scene-keywords": "1 procedural arch, cane, okhli, kite, letters from a real Devanagari font; 2 PBR scans on wood, brick, stone, bark; 3 instanced grass, cane, leaves, wool; 4 soft shadows per shot; 5 no water in the story; 6 owl hollow with its own warm light, letters glow; 7 leaves, dust, stars, confetti; 8 bloom and warm grade",
+  "realistic-3d-scene": "displaced hills, alpha-cut leaves lit from behind, wind in the leaf shader (it stops when the story says so), blue haze on far hills",
+  "make-3d-look-real-v2": "scanned CC0 surfaces through ph_prep.py, sky light, contact shadows (ambient occlusion), its ten words by hand; kept soft and bright for small children",
+  "others": "tinkitots-3d-cast, pixelfx-video (looked at, own 3D particles fit better), video-sound-kit (40 real CC0 sounds), humanizer (description), youtube-thumbnail, video-check"
+ },
+ "checker": "PASS (separate agent) on the finished file: script 9, picture 8, camera 8, movement 8, sound 8 (measured, not heard). Two FAIL rounds on the first version (old song); the new version with the ElevenLabs song had one FAIL (bell rope, length), fixed, then PASS",
+ "tags": [
+  "hindi swar song",
+  "a aa i ee song",
+  "a se anar",
+  "hindi varnamala for kids",
+  "Tinkitots",
+  "hindi cartoon",
+  "kids cartoon",
+  "cartoon for kids",
+  "hindi rhymes",
+  "nursery rhymes",
+  "nursery rhymes in hindi",
+  "kids songs",
+  "bacchon ke gane",
+  "bacchon ka cartoon",
+  "balgeet",
+  "cartoon video",
+  "baby songs",
+  "kids learning videos",
+  "hindi cartoon new",
+  "baby cartoon hindi",
+  "बच्चों का कार्टून",
+  "बाल गीत",
+  "3d cartoon video",
+  "toddler learning songs",
+  "kids songs hindi",
+  "poem hindi",
+  "hindi rhymes cartoon",
+  "बच्चों के गाने"
+ ],
+ "tags_chars": 490,
+ "tags_research": [
+  {
+   "tag": "hindi swar song",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "a aa i ee song",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "a se anar",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi varnamala for kids",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "Tinkitots",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "kids cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "cartoon for kids",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi rhymes",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "nursery rhymes",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "nursery rhymes in hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "kids songs",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "bacchon ke gane",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "bacchon ka cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "balgeet",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "cartoon video",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "baby songs",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "kids learning videos",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi cartoon new",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "baby cartoon hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "बच्चों का कार्टून",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "बाल गीत",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "3d cartoon video",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "toddler learning songs",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "kids songs hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "poem hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi rhymes cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "बच्चों के गाने",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  }
+ ]
+}
