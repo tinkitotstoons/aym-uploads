@@ -1,0 +1,655 @@
+{
+ "viewer": "a 3-year-old who loves dogs and messy hands; the parent wants colours learnt in Hindi without a lesson feeling",
+ "problem": "Coloured paw prints are everywhere and nobody knows whose they are",
+ "promise": "Follow the paw prints and find who made them; hear laal, peela, neela, hara and see yellow and blue paint make green",
+ "hook_spoken": "ठप ठप ठप्पा, रंगीले पाँव! ये किसके पाँव?",
+ "hook_text": "मैंने नहीं किया!",
+ "cta_goal": "stamp and dance along, then subscribe because we sing and dance together every day",
+ "script_scores": {
+  "hook": 9,
+  "fits_viewer": 9,
+  "clear": 9,
+  "useful": 8,
+  "specific": 9,
+  "holds_attention": 9,
+  "new": 9,
+  "cta": 8,
+  "makes_subscriber": 8,
+  "overall": 9,
+  "would_a_3_year_old_join_in": 9
+ },
+ "title": "Rang Birange Paon Kiske? Colours Song Hindi | Tinkitots #kids #nurseryrhymes #kidssongs #cartoon",
+ "title_format": "B",
+ "title_archetype": "A3+A7",
+ "description": "Gaano ka Guldasta: Rang Birange Paon! A Hindi colours song about a mystery: red, yellow and blue paw prints are everywhere. Whose are they?\n\nMoti says it was not him, and his paws are clean! Tinku and Chinki ride the colour-cycle after the prints: through a blue lane, a tulip garden, a sunflower field and a fountain square. Look closely at the basket and you may find the answer before they do.\nAt the park the picture needs green leaves, but there is no green paint. One small jump fixes it: yellow and blue make green!\n\nWhat your child learns: laal, peela, neela and hara, how yellow and blue mix into green, playing together, and washing hands with soap after painting.\nJoin in: ring the bell, cover your eyes, jump three times, point to the sound, and call Rangu loudly.\n\nNew friend: Rangu, a tiny cream puppy with colourful paws!\n\nSong and music made with AI tools. Pictures and animation made in code by Tinkitots.\n\n#coloursong #rangseekho #Tinkitots #Animation #Baby #3DAnimation #KidsVideo #KidsLearning #Children #CartoonVideo #FunnyCartoon #KidsCartoon #PreschoolLearning #BabySongs #KidsAnimation #HindiCartoon #KidsSong #FamilyFun #Preschool #ToddlerSongs #KidsEntertainment #ToddlerLearning #Poem #KidsFun #Toddlers #CartoonForKids #KidsEducation #3DCartoon #BabyVideos #Rhymes #SingAlong #KidsMusic #PreschoolSongs #ForKids #FunLearning #HindiRhymes #ChildrenSongs #KidsRhymes #AnimatedCartoon #ChildrensMusic #LearnWithFun #SongsForKids #HindiPoem #Balgeet #RhymesForKids #BabyCartoon",
+ "topic_tags": [
+  "colours song hindi",
+  "rang seekho",
+  "rang birange paon",
+  "colors for kids in hindi"
+ ],
+ "topic_hashtags": [
+  "#coloursong",
+  "#rangseekho"
+ ],
+ "hook_formula": "TT-H6",
+ "thumb_idea": "In the video's own blue lane: Moti, shocked, holds up two clean paws while Rangu grins out of the basket behind him with a red and a yellow paw on the rim",
+ "thumb_words": "मैंने नहीं किया!",
+ "thumb_template": "T1-XL",
+ "category_id": 27,
+ "playlists": [
+  "PLEnqXatwuqSU",
+  "PLXRRIQcwW7X8"
+ ],
+ "playlist_names": [
+  "Seekho",
+  "Gaane"
+ ],
+ "series": "Gaano ka Guldasta",
+ "song": "owner-song",
+ "song_note": "made with the owner's ElevenLabs credits at his request on 29 Dec 2026 (kit repo songs/2027-01-02-long.mp3); two dropped lines at 2:30 are our child clone voice; the take leaves out 'मोती भैया, कर दो माफ़'",
+ "music_style": "sunny calypso pop with a light ska bounce, 118 BPM, steel drum, trumpets",
+ "hero": "colour-cycle: big red three-wheeler with yellow wheels, pinwheels, bell, paint tubs and a basket",
+ "story_type": "mystery: whose paw prints? the culprit rides with them; his mistake makes the missing green",
+ "lesson": "पीला और नीला मिले तो हरा; मिलकर खेलो; खेल के बाद साबुन से हाथ धो लो",
+ "ask_viewer": [
+  35.5,
+  63.2,
+  106.1,
+  133.9,
+  164.0
+ ],
+ "guests": "Rangu (new, tiny cream puppy)",
+ "made_for_kids": true,
+ "post": "2027-01-02 10:00 IST",
+ "length_note": "3:47 with 4 s logo sting",
+ "shots": [
+  [
+   0,
+   "blue painted lane",
+   "stamp dance beside the colour-cycle, red paw prints pop up at every beat",
+   35
+  ],
+  [
+   4.2,
+   "blue painted lane",
+   "lunge left and right, pointing at the prints",
+   35
+  ],
+  [
+   8.3,
+   "blue painted lane",
+   "big sway right and left, petals fall",
+   40
+  ],
+  [
+   12.3,
+   "blue painted lane",
+   "clap, stamp and whirl",
+   36
+  ],
+  [
+   16.2,
+   "blue painted lane",
+   "run along the red trail, crouch, jump up with a gasp",
+   32
+  ],
+  [
+   21.1,
+   "blue painted lane",
+   "Chinki scolds Moti and lifts his paw",
+   37
+  ],
+  [
+   25.3,
+   "blue painted lane",
+   "Moti sits up and waves two clean paws",
+   49
+  ],
+  [
+   27.2,
+   "blue painted lane",
+   "Chinki taps the three paint tubs, all draw a tree in the air",
+   39
+  ],
+  [
+   31.4,
+   "blue painted lane",
+   "both ride the colour-cycle after the prints, Moti gallops",
+   30
+  ],
+  [
+   35.5,
+   "blue painted lane",
+   "Tinku asks us to ring the bell and rings it",
+   34
+  ],
+  [
+   40.6,
+   "blue painted lane",
+   "close on the bell, everyone bounces to the tring",
+   49
+  ],
+  [
+   43.9,
+   "tulip garden",
+   "run into the tulip garden along the trail",
+   25
+  ],
+  [
+   47.6,
+   "tulip garden",
+   "run once round the red tulip bed, camera circling with them",
+   24
+  ],
+  [
+   49.7,
+   "tulip garden",
+   "Tinku, dizzy, catches a tail: it is Moti's",
+   38
+  ],
+  [
+   53.6,
+   "tulip garden",
+   "Moti turns his nose up, Chinki laughs",
+   38
+  ],
+  [
+   55.8,
+   "sunflower field",
+   "tiptoe along yellow prints",
+   34
+  ],
+  [
+   59.5,
+   "sunflower field",
+   "jump and duck down between the sunflowers",
+   35
+  ],
+  [
+   63.2,
+   "sunflower field",
+   "Chinki whispers, asks us to cover our eyes and covers hers",
+   42
+  ],
+  [
+   67.4,
+   "sunflower field",
+   "they count with eyes covered, camera glides to the basket: a small tail wags out of the cloth",
+   41
+  ],
+  [
+   70.9,
+   "sunflower field",
+   "a bee flies round and lands on Moti's nose",
+   29
+  ],
+  [
+   76.0,
+   "sunflower field",
+   "Moti sneezes, petals fly, kids tumble back",
+   36
+  ],
+  [
+   78.1,
+   "sunflower field",
+   "a small shape dashes between the stalks back to the cycle, kids point and run",
+   26
+  ],
+  [
+   81.6,
+   "sunflower field",
+   "riding dance down the yellow road",
+   28
+  ],
+  [
+   85.9,
+   "sunflower field",
+   "stamp and point dance",
+   41
+  ],
+  [
+   90.0,
+   "sunflower field",
+   "sway dance, the scarecrow sways too",
+   41
+  ],
+  [
+   94.0,
+   "sunflower field",
+   "clap, stamp, whirl with the scarecrow",
+   33
+  ],
+  [
+   98.0,
+   "fountain square",
+   "ride into the fountain square",
+   20
+  ],
+  [
+   100.5,
+   "fountain square",
+   "tiptoe along the blue prints",
+   33
+  ],
+  [
+   106.1,
+   "fountain square",
+   "Chinki asks us to jump: thap thap thap",
+   34
+  ],
+  [
+   110.3,
+   "fountain square",
+   "three big jumps across the wet tiles",
+   35
+  ],
+  [
+   114.2,
+   "fountain square",
+   "the fountain shoots up, they hop back and laugh",
+   32
+  ],
+  [
+   118.2,
+   "fountain square",
+   "water washes every print away",
+   40
+  ],
+  [
+   121.8,
+   "fountain square",
+   "all three sink down, chins on hands",
+   42
+  ],
+  [
+   125.8,
+   "fountain square",
+   "Chinki sighs, the basket behind them wobbles",
+   41
+  ],
+  [
+   130.2,
+   "fountain square",
+   "they hear koon koon, hands to their ears",
+   38
+  ],
+  [
+   133.9,
+   "fountain square",
+   "they point the wrong way, Moti barks at the basket, both whip round",
+   42
+  ],
+  [
+   139.6,
+   "fountain square",
+   "Tinku pulls the cloth off the basket",
+   31
+  ],
+  [
+   142.3,
+   "fountain square",
+   "two eyes peep over the rim, the kids gasp, Rangu pops up",
+   43
+  ],
+  [
+   144.1,
+   "fountain square",
+   "Rangu leaps out and shows his coloured paws",
+   31
+  ],
+  [
+   148.3,
+   "tulip garden",
+   "look back 1: he hopped in the tulips behind their backs",
+   28
+  ],
+  [
+   149.2,
+   "sunflower field",
+   "look back 2: he climbed into the basket while they counted",
+   36
+  ],
+  [
+   150.1,
+   "blue painted lane",
+   "look back 3: he rode in the basket down the blue lane",
+   35
+  ],
+  [
+   152.0,
+   "fountain square",
+   "Chinki lifts Rangu and hugs him, hearts",
+   41
+  ],
+  [
+   154.4,
+   "park with the white wall",
+   "Chinki paints a red flower, Tinku the yellow sun",
+   22
+  ],
+  [
+   158.4,
+   "park with the white wall",
+   "Tinku sweeps the blue sky, Chinki paints the tree, both shrug at the bare branches",
+   22
+  ],
+  [
+   162.4,
+   "park with the white wall",
+   "they look into the tubs: red, yellow, blue, no green",
+   40
+  ],
+  [
+   164.0,
+   "park with the white wall",
+   "they call Rangu with hands round the mouth, we call too",
+   38
+  ],
+  [
+   168.6,
+   "park with the white wall",
+   "Rangu wiggles and runs up, kids clap the drum roll",
+   22
+  ],
+  [
+   173.6,
+   "park with the white wall",
+   "Rangu flies through the air towards the wet yellow leaf",
+   22
+  ],
+  [
+   175.8,
+   "park with the white wall",
+   "close: the blue paw presses into the wet yellow and leaves its print",
+   49
+  ],
+  [
+   177.7,
+   "park with the white wall",
+   "blue on yellow turns green, first leaves open",
+   31
+  ],
+  [
+   181.5,
+   "park with the white wall",
+   "they stamp green hand leaves on the tree",
+   24
+  ],
+  [
+   185.8,
+   "park with the white wall",
+   "final stamp dance with Rangu, confetti",
+   34
+  ],
+  [
+   189.7,
+   "park with the white wall",
+   "lunge and point dance",
+   36
+  ],
+  [
+   193.7,
+   "park with the white wall",
+   "big sway dance",
+   35
+  ],
+  [
+   198.0,
+   "park with the white wall",
+   "clap, stamp, whirl, star jump, confetti",
+   28
+  ],
+  [
+   202.9,
+   "park with the white wall",
+   "yellow palm and blue palm press together and turn green, a hug",
+   34
+  ],
+  [
+   209.3,
+   "park with the white wall",
+   "soapy hands and paws at the tap",
+   28
+  ],
+  [
+   211.9,
+   "park with the white wall",
+   "they chug like a train across the lawn",
+   32
+  ],
+  [
+   217.0,
+   "park with the white wall",
+   "riding wave, Rangu in the basket, subscribe",
+   30
+  ],
+  [
+   222.7,
+   "logo",
+   "Tinkitots logo and subscribe button",
+   0
+  ]
+ ],
+ "drive_file": "Rang Birange Paon.mp4",
+ "thumb_file": "Rang Birange Paon thumbnail.jpg",
+ "skills": {
+  "animation-director": "direction sheet in brief.md: curiosity as the one feeling, quiet beat (2:02-2:10) before the reveal, crouch before each jump, ears and tassels late, 32 one-frame pose jumps found and blended over 0.2 s, own camera curve per line",
+  "3d-scene-keywords": "1 procedural jharokha houses, trike, fountain, tulips; 2 PBR scans on stone, wood, plaster; 3 instanced tulips, sunflowers, grass, blue town; 4 fitted soft shadows; 5 fountain water plus a real mirrored reflection on the wet tiles; 6 lamps in the arcade; 7 drops, petals, bubbles, confetti; 8 bloom and warm grade",
+  "realistic-3d-scene": "displaced ground and hills, cut-out leaves and petals lit from behind, wind in the tulip and sunflower shaders, planar reflection broken by small ripples, haze on far hills",
+  "make-3d-look-real-v2": "CC0 scans through ph_prep.py on every wall, road and basket board, sky light, contact shadows (ambient occlusion), film grade; its vehicle script does not fit a toy cycle, so its ten words were applied by hand",
+  "others": "tinkitots-3d-cast, tinkitots-cartoon-short, video-sound-kit (43 real CC0 sounds), pixelfx-video (read; own 3D particles fit better), video-check"
+ },
+ "tags": [
+  "colours song hindi",
+  "rang seekho",
+  "rang birange paon",
+  "colors for kids in hindi",
+  "Tinkitots",
+  "hindi cartoon",
+  "kids cartoon",
+  "cartoon for kids",
+  "hindi rhymes",
+  "nursery rhymes",
+  "nursery rhymes in hindi",
+  "kids songs",
+  "bacchon ke gane",
+  "bacchon ka cartoon",
+  "balgeet",
+  "cartoon video",
+  "baby songs",
+  "बच्चों के गाने",
+  "preschool learning",
+  "hindi poem for kids",
+  "3d cartoon",
+  "baby cartoon",
+  "hindi cartoon video",
+  "rhymes in hindi",
+  "hindi rhymes for kids",
+  "toddler learning",
+  "kids video",
+  "hindi rhymes for babies"
+ ],
+ "tags_chars": 498,
+ "tags_research": [
+  {
+   "tag": "colours song hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "rang seekho",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "rang birange paon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "colors for kids in hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "Tinkitots",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "kids cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "cartoon for kids",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi rhymes",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "nursery rhymes",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "nursery rhymes in hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "kids songs",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "bacchon ke gane",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "bacchon ka cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "balgeet",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "cartoon video",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "baby songs",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "बच्चों के गाने",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "preschool learning",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi poem for kids",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "3d cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "baby cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi cartoon video",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "rhymes in hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi rhymes for kids",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "toddler learning",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "kids video",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi rhymes for babies",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  }
+ ],
+ "checker": {
+  "result": "PASS (round 2)",
+  "marks": {
+   "script": 9,
+   "picture": 8,
+   "camera": 8,
+   "body_movement": 8,
+   "sound": 8
+  },
+  "note": "sound measured, not heard"
+ }
+}
