@@ -4,7 +4,7 @@
  yt.py check <aym|tt|adi> <short|long> <plan.json> [video.mp4] [compilation|alphabet]     PASS / FAIL list
 To change a rule: replace the old line here, raise VERSION, save claude/rules/yt.py. Never add history."""
 import sys, re, json, subprocess, datetime as dt
-VERSION = "2026-12-28j"
+VERSION = "2026-12-30a"
 D = "Mon Tue Wed Thu Fri Sat Sun".split()
 
 # ---------- numbers ----------
@@ -122,7 +122,7 @@ CARD = {
 - Every spoken line (lesson, "कल गाएँगे", subscribe): inside the owner's song; in a sing.py song the child voices of VOICE.
 - Rendered native (1920x1080 or 1080x1920) at 60 fps: never upscaled, never 30 fps. Short of time → a shorter video. Original words and tunes only, no film songs.
 - Title: English (Hindi words in Roman), hook first, ends "| Tinkitots"; words max 59 characters with that, then the 4 fixed hashtags. #Shorts only in the description.
-- Thumbnail on every video, Short and long, is made ONLY the way of the 28 Dec ginti thumbnail (owner, 28 Dec 2026): own 3D scene from kit repo tinkitots-kit-: tinkitots-shorts-kit/studio/thumb3d/ (README there; examples ginti, lori), never a video frame or the old thumb.py. The method stays, the picture changes: new backdrop, colours, layout, characters and hero object each time. It must tell what happens in the video and be catchy. 1-2 characters, face at least 40% of the height, one hero object, different placement from the last 3. Words (owner, 28 Dec 2026): the old 1-3 word limit is gone; as many as the hook needs but not many (about 3-6), Hindi or English, big enough to read at 320 px.
+- Thumbnail on every video, Short and long, is made ONLY the way of the 28 Dec ginti thumbnail (owner, 28 Dec 2026): own 3D scene from kit repo tinkitots-kit-: tinkitots-shorts-kit/studio/thumb3d/ (README there; examples ginti, lori), never a video frame or the old thumb.py. BACKDROP = a real place inside the video's own 3D set, new camera and pose (thumb3d/from-set/README.md); never sunburst rays or a plain gradient (owner, 30 Dec 2026: they all looked the same). New place, camera height, layout, characters, hero object and word style each time. It must tell what happens in the video and be catchy. 1-2 characters, face at least 40% of the height, one hero object, different placement from the last 3. Words (owner, 28 Dec 2026): the old 1-3 word limit is gone; as many as the hook needs but not many (about 3-6), Hindi or English, big enough to read at 320 px.
 - Description starts "<Series>: …" and has "Song and music made with AI tools." (sing.py song: "... in our own voices.") Playlists: series + Gaane; festival + Tyohaar; compilations + "Hindi Rhymes Collection | Tinkitots".""",
  "adi": """AMULYA DHAN INVEST: Hinglish share market education, not for kids, category 27.
 - SEBI (owner is not registered): no buy/sell/hold, target, entry, forecast, tip, stock list, return promise, broker link. Real prices only 30+ days old with date + source on screen. Invented numbers carry EXAMPLE from the first second. Real cases only from official records; check every figure there, unsure → drop it.
