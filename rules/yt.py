@@ -4,15 +4,15 @@
  yt.py check <aym|tt|adi> <short|long> <plan.json> [video.mp4] [compilation|alphabet]     PASS / FAIL list
 To change a rule: replace the old line here, raise VERSION, save claude/rules/yt.py. Never add history."""
 import sys, re, json, subprocess, datetime as dt
-VERSION = "2026-12-30a"
+VERSION = "2026-12-30b"
 D = "Mon Tue Wed Thu Fri Sat Sun".split()
 
 # ---------- numbers ----------
-# Owner, 27 Dec 2026: the weaker format is cut (Studio data to 23 Dec): aym longs 2 a week (Wed, Sun), tt Shorts 1 a week (Fri). Raised again only when he says.
+# Owner, 27 Dec 2026: the weaker format is cut (Studio data to 23 Dec): tt Shorts 1 a week (Fri). Owner, 30 Dec 2026: aym longs are PAUSED, none is made (runs long={}; before: {"Mon":[2],"Thu":[3]} = Wed, Sun). Changed again only when he says.
 N = {
  "aym": dict(name="ASK YOUR MIND", short=(50, 60), long=(180, 240), slack=15, fps=0,
   time=dict(short="7:00 PM", long="7:00 PM"),
-  runs=dict(short={"Mon":[1],"Tue":[1],"Wed":[1],"Thu":[1,2],"Fri":[2,3]}, long={"Mon":[2],"Thu":[3]}),
+  runs=dict(short={"Mon":[1],"Tue":[1],"Wed":[1],"Thu":[1,2],"Fri":[2,3]}, long={}),
   kind=dict(short=dict(zip(D, "Human Behaviour,Life Lessons,Psychology,Motivational,Moral Story,Psychology,Motivational".split(","))),
             long=dict(Wed="Moral Story / Psychology in turn", Sun="Motivational / Human Behaviour / Life Lessons in turn"))),
  "tt": dict(name="Tinkitots", short=(20, 35), long=(210, 270), slack=15, fps=60,
@@ -34,7 +34,6 @@ SEBI = r"guarantee|jackpot|multibagger|sure ?shot|double (your|paisa)|paisa doub
 # ---------- one-time notes: (from, to, channel, job, text); they stop showing by themselves ----------
 NOTES = [
  ("2026-12-27","2027-01-01","tt","long-make","The longs of Thu 31 Dec and Fri 1 Jan are the owner's own New Year story: project doc claude/tinkitots/new-year-2027.md (set: claude/tinkitots/kit/pahadi.js). Never make any other video for these two dates. Its Status line says whether he has approved the pictures: not approved → no full render, report that his yes is missing; approved → make them exactly as written there. Their songs come from the owner (RaoMusic): plan key song = \"owner-song\"; no file from him → no render, report."),
- ("2026-12-28","2026-12-30","aym","long-make","The Wed 30 Dec long is missing: make it now (plan: next-week-plan.md). Mon 28 Dec's long is already scheduled."),
  ("2026-12-27","2027-01-02","tt","long-make","Owner 27 Dec: the longs of 28, 29 and 30 Dec were made under the old rules and are poor. REMAKE them under this card with a NEW story each (not the old script), one per run. Owner 28 Dec: never two longs on one day, so a remake does NOT go on its old date: its branch is the next empty long slot after Mon 4 Jan (outbox/tt-<that date>-long). 29 Dec's remake is done (Auto Ko Aayi Hichki, Tue 5 Jan). Open normal slots come first. The Sun 3 Jan compilation only after that."),
  ("2026-12-28","2027-01-09","tt","make","Songs now come from the owner (card, SONG). Tue 29 Dec's long-make run has no slot of its own: it writes and sends him the lyrics for Sat 2 Jan (and Fri 1 Jan's Short if that slot is open) first, then does its other work. The model of a lyrics doc, and of how a finished song is fitted to the picture, is claude/tinkitots/songs/auto-hichki.md + kit episodes/2026-12-29-auto-hichki-long/README.md."),
  ("2026-12-27","2027-01-02","tt","short-make","Owner 27 Dec: ignore the 'already scheduled' note for Tinkitots. REMAKE the Shorts of 28 and 30 Dec under this card with a new story, branch outbox/tt-<date>-short-v2, then the normal slots."),
@@ -83,6 +82,7 @@ WEEKLY = """WEEKLY (Saturday, cloud, one agent per channel, Studio closed)
 Never: name, handle, logo, banner, cast, monetisation, the number of videos a week (suggest only), buying engagement, deleting videos."""
 CARD = {
  "aym": """ASK YOUR MIND: Hindi, everyday psychology and moral stories, not for kids, category 27.
+- LONGS PAUSED (owner, 30 Dec 2026: they get no views): make, render and plan no new long, not even with spare time, until he says so. Shorts go on unchanged. A finished long in an outbox branch is still uploaded. A Short's related_long is an existing public long.
 - Short 50-60 s (about 105-110 words: the cloned voice speaks slower). Long 3-4 min. Voices: see VOICE in MAKE.
 - One person, one real moment the viewer knows. Trouble visible in the first 3 s; long: promise by 15 s. No intro, no greeting, no label ("दिन 1", "क्या आप जानते हैं") at the start.
 - Ending: full moral → ONE easy question on a pill → subscribe line + button.
