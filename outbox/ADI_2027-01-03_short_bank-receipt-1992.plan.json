@@ -83,8 +83,7 @@
   "animation-director",
   "3d-scene-keywords",
   "video-sound-kit",
-  "video-check",
-  "youtube"
+  "video-check"
  ],
  "music": "original, made in code (music.py)",
  "duration_s": 43.34,
@@ -304,7 +303,7 @@
    "source": "category-list"
   }
  ],
- "loudness": "-14.0 LUFS / about -1.7 dBTP",
+ "loudness": "-14.3 LUFS, true peak under -1 dBTP",
  "sfx": "real CC0 (Openverse) 48 sounds",
  "checker": "separate agent: check 1 FAIL (grille over a face, mirrored sign, cut receipt, gift bow) -> fixed; check 2 FAIL (door through the man, receipt edge, calendar, name in description) -> fixed; final check PASS: script 8, picture 8, camera 8, body movement 8, sound 8 (measured, not listened to)",
  "status": "made, checker PASS, not uploaded"
