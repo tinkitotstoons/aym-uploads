@@ -75,8 +75,7 @@
   "animation-director",
   "3d-scene-keywords",
   "video-sound-kit",
-  "video-check",
-  "youtube"
+  "video-check"
  ],
  "music": "original, made in code (music.py)",
  "duration_s": 42.2,
@@ -303,7 +302,7 @@
    "source": "category-list"
   }
  ],
- "loudness": "-14.0 LUFS / about -1.7 dBTP",
+ "loudness": "-14.0 LUFS, true peak under -1 dBTP",
  "sfx": "real CC0 (Openverse) 47 sounds",
  "checker": "separate agent: round 1 FAIL (8 of 10 lying while the board said 9; button over faces) -> fixed; round 2 PASS: script 8.5, picture 8, camera 8.5, body movement 8.5, sound 8 (measured, not listened to)",
  "status": "made, checker PASS, not uploaded"
