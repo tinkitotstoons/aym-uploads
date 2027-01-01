@@ -1,0 +1,1661 @@
+{
+ "compilation": true,
+ "viewer": "a 2-6 year old who loves trains; the parent wants ten calm minutes of Hindi songs in one video",
+ "problem": "The big toy train sets off for the fair and its fourth wagon is gone",
+ "promise": "Ride the song train: find the lost wagon, then open a new song at the station each time",
+ "hook_spoken": "छुक छुक छुक छुक, रेल चली!",
+ "hook_text": "डिब्बा कहाँ गया?",
+ "cta_goal": "whistle, turn hands and look for the wagon, then subscribe because tomorrow we count 11 to 20 with the red ball",
+ "script_scores": {
+  "hook": 9,
+  "fits_viewer": 9,
+  "clear": 9,
+  "useful": 8,
+  "specific": 8,
+  "holds_attention": 8,
+  "new": 8,
+  "cta": 8,
+  "makes_subscriber": 8,
+  "overall": 8,
+  "would_a_3_year_old_join_in": 9
+ },
+ "title": "Dibba Kahan Gaya? Train Song + Hindi Rhymes | Tinkitots #kids #nurseryrhymes #kidssongs #cartoon",
+ "title_format": "A",
+ "title_archetype": "A2",
+ "description": "Gaano ki Rail: Chhuk Chhuk Rail and three more Hindi songs in one long toy train ride! At the station of songs the big red engine is ready, but where is the fourth wagon?\n\nEverybody looks here and there, and then Moti comes pulling it along the rails! All push together, click, and the train is whole again. Then it stops at the song station, and every picture on the board opens a new song.\n\n0:00 Chhuk Chhuk Rail (new film!)\n1:14 Rang Birange Paon (Colours song)\n5:03 Naye Saal Ka Pehla Kaam (Good habits)\n7:51 Udan Khatola (Flying cabin story song)\n10:30 Mela and goodbye\n\nWhat your child learns: numbers on the wagons, colours and mixing green, small good deeds for the new year, helping each other.\nJoin in: turn your hands like wheels, blow the whistle poon poon, find the lost wagon, clap and count down.\n\nWatch each song by itself:\nChhuk Chhuk Rail: https://youtu.be/A3Zn-NeigcU\nRang Birange Paon: https://youtu.be/oZWUczybBTQ\nNaye Saal Ka Pehla Kaam: https://youtu.be/FDPZyYC-Mts\nUdan Khatola: https://youtu.be/nmc5R_-2Qy0\n\nSong and music made with AI tools. Pictures and animation made in code by Tinkitots.\n\n#traincartoon #relgadi #Tinkitots #Animation #Baby #3DAnimation #KidsVideo #KidsLearning #Children #CartoonVideo #FunnyCartoon #KidsCartoon #PreschoolLearning #BabySongs #KidsAnimation #HindiCartoon #KidsSong #FamilyFun #Preschool #ToddlerSongs #KidsEntertainment #ToddlerLearning #Poem #KidsFun #Toddlers #CartoonForKids #KidsEducation #3DCartoon #BabyVideos #Rhymes #SingAlong #KidsMusic #PreschoolSongs #ForKids #FunLearning #HindiRhymes #ChildrenSongs #KidsRhymes #AnimatedCartoon #ChildrensMusic #LearnWithFun #SongsForKids #HindiPoem #Balgeet #RhymesForKids #BabyCartoon",
+ "topic_tags": [
+  "chhuk chhuk rail",
+  "train song hindi",
+  "rail gadi cartoon",
+  "hindi rhymes collection"
+ ],
+ "topic_hashtags": [
+  "#traincartoon",
+  "#relgadi"
+ ],
+ "hook_formula": "TT-H2",
+ "thumb_idea": "In the video's own tulip valley: Tinku, mouth wide open, hands up, right of the surprised red engine; windmill and pink trees behind; small 10 MIN badge",
+ "thumb_words": "डिब्बा कहाँ गया?",
+ "thumb_template": "T2",
+ "category_id": 1,
+ "playlists": [
+  "Hindi Rhymes Collection | Tinkitots",
+  "PLXRRIQcwW7X8"
+ ],
+ "playlist_names": [
+  "Hindi Rhymes Collection | Tinkitots",
+  "Gaane"
+ ],
+ "playlist_note": "\"Hindi Rhymes Collection | Tinkitots\" does not exist yet: the PC upload run creates it (todo.md B.6) and adds this video; then Gaane",
+ "series": "Gaano ki Rail",
+ "song": "owner-song",
+ "song_note": "all four songs are the owner's RaoMusic songs: Chhuk Chhuk Rail (songs/2026-12-23-long.mp3, shortened on the beat, own interlude as the bed at the station), Rang Birange Paon (2 Jan), Naye Saal Ka Pehla Kaam (1 Jan), Udan Khatola (31 Dec). The few spoken lines at the station and the goodbye are the clone child voices kid_boy / kid_girl",
+ "music_style": "toy train folk-pop, 150 BPM, flute and clapping, then the three songs in their own styles",
+ "hero": "big red toy train with a singing face and five numbered wagons",
+ "story_type": "lost and found: a wagon is missing, search, a friend brings it, push together, ride to the fair; the train then links the songs",
+ "lesson": "साथ चलो, साथ गाओ, तो मज़ा दुगना हो जाता है",
+ "ask_viewer": [
+  6.7,
+  35.5,
+  57.9,
+  109.1,
+  136.8,
+  179.7,
+  207.5,
+  237.6,
+  287.9,
+  363.5,
+  402.4,
+  426.5,
+  436.4,
+  453.8,
+  530.4,
+  542.3,
+  560.1,
+  595.7,
+  622.8,
+  640.8
+ ],
+ "made_for_kids": true,
+ "post": "2027-01-03 10:00 IST",
+ "length_note": "10:52 with the 4 s logo sting",
+ "chapters": [
+  [
+   "0:00",
+   "Chhuk Chhuk Rail (new film!)"
+  ],
+  [
+   "1:14",
+   "Rang Birange Paon (Colours song)"
+  ],
+  [
+   "5:03",
+   "Naye Saal Ka Pehla Kaam (Good habits)"
+  ],
+  [
+   "7:51",
+   "Udan Khatola (Flying cabin story song)"
+  ],
+  [
+   "10:30",
+   "Mela and goodbye"
+  ]
+ ],
+ "new_seconds": 117,
+ "shots": [
+  [
+   0,
+   "tulip valley with windmills",
+   "sing in the moving train, the engine blinks and sings, stars pop from the wheels",
+   36
+  ],
+  [
+   3.49,
+   "tulip valley with windmills",
+   "wave from the wagons as the train rushes along the tulips",
+   21
+  ],
+  [
+   6.69,
+   "tulip valley with windmills",
+   "turn hands like wheels and ask us to do it too",
+   35
+  ],
+  [
+   9.91,
+   "tulip valley with windmills",
+   "Tinku pulls the cord three times, big puffs and stars",
+   31
+  ],
+  [
+   13.11,
+   "song station",
+   "Chinki hops up to the engine and asks who drives",
+   49
+  ],
+  [
+   16.34,
+   "song station",
+   "Tinku bounces up in the cab and thumps his chest",
+   37
+  ],
+  [
+   19.48,
+   "song station",
+   "station uncle blows the whistle, Moti throws his head back",
+   28
+  ],
+  [
+   22.7,
+   "song station",
+   "train rolls off, all shrug and look around, Moti rides along",
+   21
+  ],
+  [
+   25.99,
+   "autumn wood with the stone bridge",
+   "train brakes, uncle points at the empty place, a dotted wagon 4 blinks there",
+   22
+  ],
+  [
+   29.19,
+   "autumn wood with the stone bridge",
+   "Tinku and Chinki look left and right with hands over their eyes",
+   36
+  ],
+  [
+   32.29,
+   "autumn wood with the stone bridge",
+   "train rolls onto the stone bridge and brakes, all lean back",
+   18
+  ],
+  [
+   35.47,
+   "autumn wood with the stone bridge",
+   "uncle asks us to find the wagon and points, Moti runs off",
+   25
+  ],
+  [
+   38.72,
+   "autumn wood with the stone bridge",
+   "Moti pulls wagons 4 and 5 along the rails with a rope",
+   21
+  ],
+  [
+   41.9,
+   "autumn wood with the stone bridge",
+   "both push wagon 4 up to wagon 3 till it clicks, then jump, confetti",
+   24
+  ],
+  [
+   45.14,
+   "autumn wood with the stone bridge",
+   "Moti hops into wagon 5 and dances",
+   27
+  ],
+  [
+   48.28,
+   "autumn wood with the stone bridge",
+   "whole train crosses the bridge, everyone waves",
+   21
+  ],
+  [
+   51.48,
+   "fair with the giant wheel",
+   "train rushes past the fair tents, all sing",
+   33
+  ],
+  [
+   54.67,
+   "fair with the giant wheel",
+   "camera glides along the wagons, clap, sway and dance",
+   21
+  ],
+  [
+   57.87,
+   "fair with the giant wheel",
+   "turn hands like wheels with us again",
+   38
+  ],
+  [
+   61.09,
+   "fair with the giant wheel",
+   "three toots, stars and confetti over the fair",
+   26
+  ],
+  [
+   65.13,
+   "fair with the giant wheel",
+   "all dance arm in arm before the train",
+   28
+  ],
+  [
+   67.6,
+   "song station",
+   "train steams back into the song station, everyone waves",
+   19
+  ],
+  [
+   70.0,
+   "song station",
+   "Chinki turns the picture board to coloured paws, camera dives in",
+   32
+  ],
+  [
+   73.64,
+   "paw song: blue painted lane",
+   "stamp dance beside the colour-cycle, red paw prints pop up at every beat",
+   35
+  ],
+  [
+   77.84,
+   "paw song: blue painted lane",
+   "lunge left and right, pointing at the prints",
+   35
+  ],
+  [
+   81.94,
+   "paw song: blue painted lane",
+   "big sway right and left, petals fall",
+   40
+  ],
+  [
+   85.94,
+   "paw song: blue painted lane",
+   "clap, stamp and whirl",
+   36
+  ],
+  [
+   89.84,
+   "paw song: blue painted lane",
+   "run along the red trail, crouch, jump up with a gasp",
+   32
+  ],
+  [
+   94.74,
+   "paw song: blue painted lane",
+   "Chinki scolds Moti and lifts his paw",
+   37
+  ],
+  [
+   98.94,
+   "paw song: blue painted lane",
+   "Moti sits up and waves two clean paws",
+   49
+  ],
+  [
+   100.84,
+   "paw song: blue painted lane",
+   "Chinki taps the three paint tubs, all draw a tree in the air",
+   39
+  ],
+  [
+   105.04,
+   "paw song: blue painted lane",
+   "both ride the colour-cycle after the prints, Moti gallops",
+   30
+  ],
+  [
+   109.14,
+   "paw song: blue painted lane",
+   "Tinku asks us to ring the bell and rings it",
+   34
+  ],
+  [
+   114.24,
+   "paw song: blue painted lane",
+   "close on the bell, everyone bounces to the tring",
+   49
+  ],
+  [
+   117.54,
+   "paw song: tulip garden",
+   "run into the tulip garden along the trail",
+   25
+  ],
+  [
+   121.24,
+   "paw song: tulip garden",
+   "run once round the red tulip bed, camera circling with them",
+   24
+  ],
+  [
+   123.34,
+   "paw song: tulip garden",
+   "Tinku, dizzy, catches a tail: it is Moti's",
+   38
+  ],
+  [
+   127.24,
+   "paw song: tulip garden",
+   "Moti turns his nose up, Chinki laughs",
+   38
+  ],
+  [
+   129.44,
+   "paw song: sunflower field",
+   "tiptoe along yellow prints",
+   34
+  ],
+  [
+   133.14,
+   "paw song: sunflower field",
+   "jump and duck down between the sunflowers",
+   35
+  ],
+  [
+   136.84,
+   "paw song: sunflower field",
+   "Chinki whispers, asks us to cover our eyes and covers hers",
+   42
+  ],
+  [
+   141.04,
+   "paw song: sunflower field",
+   "they count with eyes covered, camera glides to the basket: a small tail wags out of the cloth",
+   41
+  ],
+  [
+   144.54,
+   "paw song: sunflower field",
+   "a bee flies round and lands on Moti's nose",
+   29
+  ],
+  [
+   149.64,
+   "paw song: sunflower field",
+   "Moti sneezes, petals fly, kids tumble back",
+   36
+  ],
+  [
+   151.74,
+   "paw song: sunflower field",
+   "a small shape dashes between the stalks back to the cycle, kids point and run",
+   26
+  ],
+  [
+   155.24,
+   "paw song: sunflower field",
+   "riding dance down the yellow road",
+   28
+  ],
+  [
+   159.54,
+   "paw song: sunflower field",
+   "stamp and point dance",
+   41
+  ],
+  [
+   163.64,
+   "paw song: sunflower field",
+   "sway dance, the scarecrow sways too",
+   41
+  ],
+  [
+   167.64,
+   "paw song: sunflower field",
+   "clap, stamp, whirl with the scarecrow",
+   33
+  ],
+  [
+   171.64,
+   "paw song: fountain square",
+   "ride into the fountain square",
+   20
+  ],
+  [
+   174.14,
+   "paw song: fountain square",
+   "tiptoe along the blue prints",
+   33
+  ],
+  [
+   179.74,
+   "paw song: fountain square",
+   "Chinki asks us to jump: thap thap thap",
+   34
+  ],
+  [
+   183.94,
+   "paw song: fountain square",
+   "three big jumps across the wet tiles",
+   35
+  ],
+  [
+   187.84,
+   "paw song: fountain square",
+   "the fountain shoots up, they hop back and laugh",
+   32
+  ],
+  [
+   191.84,
+   "paw song: fountain square",
+   "water washes every print away",
+   40
+  ],
+  [
+   195.44,
+   "paw song: fountain square",
+   "all three sink down, chins on hands",
+   42
+  ],
+  [
+   199.44,
+   "paw song: fountain square",
+   "Chinki sighs, the basket behind them wobbles",
+   41
+  ],
+  [
+   203.84,
+   "paw song: fountain square",
+   "they hear koon koon, hands to their ears",
+   38
+  ],
+  [
+   207.54,
+   "paw song: fountain square",
+   "they point the wrong way, Moti barks at the basket, both whip round",
+   42
+  ],
+  [
+   213.24,
+   "paw song: fountain square",
+   "Tinku pulls the cloth off the basket",
+   31
+  ],
+  [
+   215.94,
+   "paw song: fountain square",
+   "two eyes peep over the rim, the kids gasp, Rangu pops up",
+   43
+  ],
+  [
+   217.74,
+   "paw song: fountain square",
+   "Rangu leaps out and shows his coloured paws",
+   31
+  ],
+  [
+   221.94,
+   "paw song: tulip garden",
+   "look back 1: he hopped in the tulips behind their backs",
+   28
+  ],
+  [
+   222.84,
+   "paw song: sunflower field",
+   "look back 2: he climbed into the basket while they counted",
+   36
+  ],
+  [
+   223.74,
+   "paw song: blue painted lane",
+   "look back 3: he rode in the basket down the blue lane",
+   35
+  ],
+  [
+   225.64,
+   "paw song: fountain square",
+   "Chinki lifts Rangu and hugs him, hearts",
+   41
+  ],
+  [
+   228.04,
+   "paw song: park with the white wall",
+   "Chinki paints a red flower, Tinku the yellow sun",
+   22
+  ],
+  [
+   232.04,
+   "paw song: park with the white wall",
+   "Tinku sweeps the blue sky, Chinki paints the tree, both shrug at the bare branches",
+   22
+  ],
+  [
+   236.04,
+   "paw song: park with the white wall",
+   "they look into the tubs: red, yellow, blue, no green",
+   40
+  ],
+  [
+   237.64,
+   "paw song: park with the white wall",
+   "they call Rangu with hands round the mouth, we call too",
+   38
+  ],
+  [
+   242.24,
+   "paw song: park with the white wall",
+   "Rangu wiggles and runs up, kids clap the drum roll",
+   22
+  ],
+  [
+   247.24,
+   "paw song: park with the white wall",
+   "Rangu flies through the air towards the wet yellow leaf",
+   22
+  ],
+  [
+   249.44,
+   "paw song: park with the white wall",
+   "close: the blue paw presses into the wet yellow and leaves its print",
+   49
+  ],
+  [
+   251.34,
+   "paw song: park with the white wall",
+   "blue on yellow turns green, first leaves open",
+   31
+  ],
+  [
+   255.14,
+   "paw song: park with the white wall",
+   "they stamp green hand leaves on the tree",
+   24
+  ],
+  [
+   259.44,
+   "paw song: park with the white wall",
+   "final stamp dance with Rangu, confetti",
+   34
+  ],
+  [
+   263.34,
+   "paw song: park with the white wall",
+   "lunge and point dance",
+   36
+  ],
+  [
+   267.34,
+   "paw song: park with the white wall",
+   "big sway dance",
+   35
+  ],
+  [
+   271.64,
+   "paw song: park with the white wall",
+   "clap, stamp, whirl, star jump, confetti",
+   28
+  ],
+  [
+   276.54,
+   "paw song: park with the white wall",
+   "yellow palm and blue palm press together and turn green, a hug",
+   34
+  ],
+  [
+   282.94,
+   "paw song: park with the white wall",
+   "soapy hands and paws at the tap",
+   28
+  ],
+  [
+   285.14,
+   "song station",
+   "Tinku drums on the cab, Chinki bounces",
+   31
+  ],
+  [
+   287.89,
+   "song station",
+   "Tinku asks us to whistle poon poon and pulls the cord twice",
+   48
+  ],
+  [
+   292.15,
+   "song station",
+   "train answers with a big puff, all cheer",
+   33
+  ],
+  [
+   295.35,
+   "song station",
+   "snow covers the platform, kids catch flakes and hop",
+   31
+  ],
+  [
+   299.7,
+   "song station",
+   "fireworks by the 2027 bell picture, Chinki dances, camera dives in",
+   29
+  ],
+  [
+   302.95,
+   "new year song: snow field",
+   "sledge races to the camera, arms up",
+   34
+  ],
+  [
+   304.95,
+   "new year song: temple",
+   "Chinki jumps and pulls the big bell",
+   36
+  ],
+  [
+   306.95,
+   "new year song: bazaar",
+   "everyone jumps and shouts Naya Saal",
+   36
+  ],
+  [
+   309.65,
+   "new year song: snow field",
+   "sledge curves past the camera",
+   34
+  ],
+  [
+   312.7,
+   "new year song: temple",
+   "friends hop on the temple steps",
+   34
+  ],
+  [
+   315.7,
+   "new year song: bridge",
+   "chorus: elbow dance on the wooden bridge",
+   36
+  ],
+  [
+   319.4,
+   "new year song: bridge",
+   "one finger up, one after the other",
+   42
+  ],
+  [
+   321.9,
+   "new year song: bazaar",
+   "small hands, then a big heart",
+   46
+  ],
+  [
+   324.6,
+   "new year song: snow field",
+   "whole team jumps in the snow",
+   34
+  ],
+  [
+   327.35,
+   "new year song: valley",
+   "first sun over the snowy village",
+   0
+  ],
+  [
+   330.15,
+   "new year song: house yard",
+   "Chinki stretches and yawns at the door",
+   42
+  ],
+  [
+   332.6,
+   "new year song: snow field",
+   "Moti dives into the snow, a cloud flies up",
+   40
+  ],
+  [
+   334.85,
+   "new year song: snow field",
+   "Tinku and Bablu throw snow in the air",
+   38
+  ],
+  [
+   336.9,
+   "new year song: valley",
+   "sun shines on the white roofs",
+   0
+  ],
+  [
+   339.5,
+   "new year song: street",
+   "walk through the new white village",
+   30
+  ],
+  [
+   341.95,
+   "new year song: house yard",
+   "Chinki rubs her sleepy eyes and asks",
+   50
+  ],
+  [
+   344.2,
+   "new year song: house yard",
+   "they think together, finger on the chin",
+   44
+  ],
+  [
+   346.85,
+   "new year song: house yard",
+   "idea! Tinku jumps with one finger up",
+   46
+  ],
+  [
+   349.15,
+   "new year song: bazaar",
+   "Tinku and Chinki sing side by side",
+   46
+  ],
+  [
+   351.65,
+   "new year song: bazaar",
+   "they fold their hands with a hop",
+   48
+  ],
+  [
+   353.95,
+   "new year song: house yard",
+   "Chinki lifts the thali full of flowers",
+   46
+  ],
+  [
+   356.45,
+   "new year song: temple",
+   "they climb the temple steps with the flowers",
+   32
+  ],
+  [
+   358.95,
+   "new year song: temple",
+   "Chinki rings the bell: tan tan",
+   40
+  ],
+  [
+   361.2,
+   "new year song: temple sky",
+   "birds open their wings and fly over the temple",
+   0
+  ],
+  [
+   363.4,
+   "new year song: temple door",
+   "hands together, they show the child how",
+   44
+  ],
+  [
+   366.15,
+   "new year song: temple door",
+   "eyes closed, a quiet moment",
+   58
+  ],
+  [
+   368.35,
+   "new year song: temple shrine",
+   "they offer flowers, petals fall softly",
+   30
+  ],
+  [
+   370.9,
+   "new year song: temple door",
+   "all friends open their eyes and smile",
+   40
+  ],
+  [
+   373.2,
+   "new year song: temple",
+   "chorus dance in the temple yard",
+   34
+  ],
+  [
+   375.15,
+   "new year song: bridge",
+   "hop over the bridge, one finger up",
+   36
+  ],
+  [
+   377.5,
+   "new year song: snow field",
+   "small hands and big heart dance",
+   40
+  ],
+  [
+   380.35,
+   "new year song: bazaar",
+   "spin and shout: it is fun",
+   38
+  ],
+  [
+   382.8,
+   "new year song: snow field",
+   "push back, one, two, and the sledge goes",
+   36
+  ],
+  [
+   385.2,
+   "new year song: snow field",
+   "sledge rushes at the camera",
+   40
+  ],
+  [
+   387.45,
+   "new year song: street",
+   "sledge flies past the bright stalls",
+   36
+  ],
+  [
+   389.7,
+   "new year song: snow field",
+   "big curve with a wave of snow",
+   34
+  ],
+  [
+   391.9,
+   "new year song: snow field",
+   "sar sar: they lean left and right",
+   42
+  ],
+  [
+   394.95,
+   "new year song: street",
+   "sledge glides along the lane, arms up",
+   36
+  ],
+  [
+   397.3,
+   "new year song: forest",
+   "hungry birds sit on the branch, Tinku looks up",
+   34
+  ],
+  [
+   399.95,
+   "new year song: forest",
+   "Tinku scatters grain, the birds hop and eat",
+   36
+  ],
+  [
+   402.35,
+   "new year song: forest",
+   "Chinki asks the child: how does a bird talk?",
+   50
+  ],
+  [
+   404.8,
+   "new year song: forest",
+   "choon choon: arms flap like wings",
+   40
+  ],
+  [
+   406.95,
+   "new year song: house yard",
+   "Dadi shivers on the bench",
+   42
+  ],
+  [
+   409.7,
+   "new year song: house yard",
+   "Chinki runs in and wraps the shawl",
+   40
+  ],
+  [
+   412.15,
+   "new year song: house yard",
+   "Dadi hugs Chinki tight",
+   46
+  ],
+  [
+   414.55,
+   "new year song: house yard",
+   "warm smiles, Moti cuddles in too",
+   48
+  ],
+  [
+   416.95,
+   "new year song: bridge",
+   "Mimi turns away on the bridge",
+   34
+  ],
+  [
+   419.35,
+   "new year song: bridge",
+   "Tinku feels sorry",
+   54
+  ],
+  [
+   421.75,
+   "new year song: bridge",
+   "he holds his ears and says sorry",
+   46
+  ],
+  [
+   424.25,
+   "new year song: bridge",
+   "Mimi laughs, both jump and hold hands",
+   44
+  ],
+  [
+   426.4,
+   "new year song: bazaar",
+   "Tinku asks the child: what will you do?",
+   54
+  ],
+  [
+   429.0,
+   "new year song: house yard",
+   "they water the plant and the flower opens",
+   40
+  ],
+  [
+   431.5,
+   "new year song: house yard",
+   "Tinku and Bablu carry the wood home",
+   36
+  ],
+  [
+   433.9,
+   "new year song: snow field",
+   "Chinki shares her ball with Mimi",
+   42
+  ],
+  [
+   436.35,
+   "new year song: bazaar",
+   "everyone shouts: Haan! Haan! Haan!",
+   42
+  ],
+  [
+   439.6,
+   "new year song: temple",
+   "final chorus at the temple gate",
+   34
+  ],
+  [
+   441.85,
+   "new year song: snow field",
+   "one finger up, hop and turn",
+   38
+  ],
+  [
+   444.3,
+   "new year song: bridge",
+   "they march over the bridge singing",
+   38
+  ],
+  [
+   447.25,
+   "new year song: house yard",
+   "Dadi and the children clap together",
+   40
+  ],
+  [
+   449.65,
+   "new year song: snow field",
+   "sledge ride again, everybody cheers",
+   36
+  ],
+  [
+   451.4,
+   "new year song: bazaar",
+   "Naya Saal! big jumps",
+   38
+  ],
+  [
+   453.75,
+   "new year song: temple",
+   "they wave to the child from the temple",
+   46
+  ],
+  [
+   456.75,
+   "new year song: snow field",
+   "the whole team dances in the sun",
+   36
+  ],
+  [
+   459.85,
+   "new year song: valley",
+   "long pull back over the happy village",
+   0
+  ],
+  [
+   464.75,
+   "song station",
+   "the flying cabin comes down with Chinki in it, Tinku waves",
+   21
+  ],
+  [
+   468.5,
+   "song station",
+   "Tinku and Moti hop into the cabin, it lifts off, camera dives in",
+   27
+  ],
+  [
+   470.88,
+   "cabin song: cabin",
+   "kids bounce and wave in the flying cabin",
+   40
+  ],
+  [
+   473.58,
+   "cabin song: valley",
+   "cabins glide over the whole village",
+   0
+  ],
+  [
+   475.66,
+   "cabin song: bazaar",
+   "jump and point at the cabin in the sky",
+   34
+  ],
+  [
+   479.48,
+   "cabin song: street",
+   "race through the village with Moti in front",
+   24
+  ],
+  [
+   482.18,
+   "cabin song: bridge",
+   "hop over the wooden bridge",
+   30
+  ],
+  [
+   484.55,
+   "cabin song: bazaar",
+   "chorus dance, arms wave left and right",
+   36
+  ],
+  [
+   486.76,
+   "cabin song: cabin",
+   "cabin swings over the snow, kids lean with it",
+   38
+  ],
+  [
+   488.95,
+   "cabin song: clock",
+   "Chinki turns the big clock hand towards 12",
+   42
+  ],
+  [
+   491.15,
+   "cabin song: bazaar",
+   "everyone points to the peak and jumps",
+   40
+  ],
+  [
+   493.28,
+   "cabin song: peak",
+   "cabin climbs to the snowy peak",
+   0
+  ],
+  [
+   495.68,
+   "cabin song: bazaar",
+   "lamps glow, friends stroll in",
+   14
+  ],
+  [
+   497.83,
+   "cabin song: street",
+   "Tinku and Chinki twirl under the lanterns",
+   40
+  ],
+  [
+   499.98,
+   "cabin song: stall",
+   "Mimi and Chinki run along the bright stalls",
+   30
+  ],
+  [
+   502.28,
+   "cabin song: stall",
+   "Chinki picks a bright ball from the stall and spins",
+   44
+  ],
+  [
+   504.48,
+   "cabin song: chai",
+   "Tinku bites a hot jalebi, Bablu dances with his",
+   46
+  ],
+  [
+   506.73,
+   "cabin song: station",
+   "Dadi waves from the foot of the steps",
+   40
+  ],
+  [
+   508.93,
+   "cabin song: station",
+   "Moti races up the steps after everyone",
+   38
+  ],
+  [
+   511.18,
+   "cabin song: cabin",
+   "cabin leaves the station with a jerk, all cheer",
+   38
+  ],
+  [
+   513.48,
+   "cabin song: sky",
+   "cabin rises, camera swoops up beside it",
+   22
+  ],
+  [
+   515.63,
+   "cabin song: cabin",
+   "kids reach up to touch the clouds",
+   42
+  ],
+  [
+   517.84,
+   "cabin song: sky",
+   "kids lean over and look down at tiny houses",
+   30
+  ],
+  [
+   520.03,
+   "cabin song: valley",
+   "tiny village like toy boxes far below",
+   0
+  ],
+  [
+   522.23,
+   "cabin song: cabin",
+   "Mimi shows a tiny box with her paws, all giggle",
+   44
+  ],
+  [
+   524.48,
+   "cabin song: cabin",
+   "cabin jerks three times, everyone grabs the rail",
+   46
+  ],
+  [
+   526.93,
+   "cabin song: sky",
+   "cabin hangs still in the middle of the sky and swings",
+   12
+  ],
+  [
+   529.28,
+   "cabin song: cabin",
+   "Tinku asks the child to clap, all clap to camera",
+   50
+  ],
+  [
+   533.23,
+   "cabin song: cabin",
+   "clap clap clap clap, then the cabin starts and all jump",
+   44
+  ],
+  [
+   537.78,
+   "cabin song: sky",
+   "cabin sails past the pink sunset, kids dance",
+   26
+  ],
+  [
+   540.03,
+   "cabin song: cabin",
+   "kids swing left and right with the cabin",
+   40
+  ],
+  [
+   542.23,
+   "cabin song: cabin",
+   "Chinki shows the time on her fingers to the child",
+   48
+  ],
+  [
+   544.48,
+   "cabin song: peak",
+   "cabin floats up to the lit peak station",
+   14
+  ],
+  [
+   546.68,
+   "cabin song: forest",
+   "friends march through the snowy trees",
+   26
+  ],
+  [
+   548.94,
+   "cabin song: forest",
+   "strong wind pushes them, scarves fly",
+   40
+  ],
+  [
+   551.12,
+   "cabin song: forest",
+   "cap is tugged twice and flies off, Tinku jumps for it",
+   38
+  ],
+  [
+   553.33,
+   "cabin song: forest",
+   "cap whirls through the air over the trees",
+   0
+  ],
+  [
+   555.62,
+   "cabin song: forest",
+   "everyone chases the cap",
+   32
+  ],
+  [
+   557.83,
+   "cabin song: forest",
+   "cap lands on a high branch, all stop with a skid",
+   24
+  ],
+  [
+   560.03,
+   "cabin song: forest",
+   "Tinku asks the child: where is my cap, point!",
+   50
+  ],
+  [
+   562.28,
+   "cabin song: forest",
+   "Bablu runs in, flexes and beats his chest",
+   44
+  ],
+  [
+   564.38,
+   "cabin song: forest",
+   "friends clap for Bablu",
+   38
+  ],
+  [
+   566.73,
+   "cabin song: forest",
+   "Bablu climbs the trunk hand over hand",
+   34
+  ],
+  [
+   568.88,
+   "cabin song: forest",
+   "Bablu drops the cap back on Tinku, all jump",
+   44
+  ],
+  [
+   571.13,
+   "cabin song: forest",
+   "all five skip away into the snow",
+   22
+  ],
+  [
+   573.38,
+   "cabin song: forest night",
+   "snow storm, small friends turn round and round",
+   16
+  ],
+  [
+   575.6,
+   "cabin song: forest night",
+   "Chinki and Tinku hug close and look around",
+   50
+  ],
+  [
+   577.83,
+   "cabin song: forest night",
+   "Moti sniffs the snow, nose wiggles, ears pop up",
+   52
+  ],
+  [
+   580.03,
+   "cabin song: forest night",
+   "Moti leads, lamps light up one by one on the path",
+   28
+  ],
+  [
+   582.28,
+   "cabin song: forest night",
+   "friends cheer Moti and hop",
+   40
+  ],
+  [
+   584.48,
+   "cabin song: path",
+   "stamp stamp stamp: big boots towards the camera",
+   30
+  ],
+  [
+   586.73,
+   "cabin song: path",
+   "everyone marches in a line and sings",
+   34
+  ],
+  [
+   588.93,
+   "cabin song: peak",
+   "they reach the top and throw up their arms",
+   26
+  ],
+  [
+   591.13,
+   "cabin song: clock",
+   "the clock shows two minutes to twelve",
+   40
+  ],
+  [
+   593.33,
+   "cabin song: peak",
+   "friends hold hands and hop, bouncing",
+   44
+  ],
+  [
+   595.58,
+   "cabin song: peak",
+   "Tinku calls the child: say it with me!",
+   54
+  ],
+  [
+   597.18,
+   "cabin song: peak",
+   "countdown 5 4 3 2 1: one friend jumps per number",
+   40
+  ],
+  [
+   600.54,
+   "cabin song: peak",
+   "one! lanterns fly up, everybody jumps",
+   34
+  ],
+  [
+   602.28,
+   "cabin song: peak",
+   "coloured lanterns rise all round, kids reach for them",
+   30
+  ],
+  [
+   604.48,
+   "cabin song: sky night",
+   "camera flies up among the lanterns",
+   0
+  ],
+  [
+   606.68,
+   "cabin song: village night",
+   "Dadi waves at the glowing sky from the village",
+   42
+  ],
+  [
+   608.93,
+   "cabin song: village night",
+   "Dadi smiles, a happy tear shines, hands on heart",
+   58
+  ],
+  [
+   611.13,
+   "cabin song: peak",
+   "big final dance, arms wave",
+   32
+  ],
+  [
+   613.33,
+   "cabin song: peak",
+   "Tinku and Chinki hold hands and spin",
+   42
+  ],
+  [
+   615.48,
+   "cabin song: peak",
+   "Bablu, Mimi and Moti jump over each other",
+   40
+  ],
+  [
+   617.73,
+   "cabin song: peak",
+   "whole team claps, twists and shouts hurray",
+   34
+  ],
+  [
+   620.03,
+   "cabin song: peak",
+   "hurray! hurray! big jumps to the camera",
+   42
+  ],
+  [
+   622.78,
+   "cabin song: peak",
+   "Chinki and Tinku wave happy new year to the child",
+   52
+  ],
+  [
+   625.58,
+   "cabin song: valley night",
+   "pull back over the peak, lanterns fill the whole sky",
+   0
+  ],
+  [
+   629.88,
+   "fair with the giant wheel",
+   "step dance with a quick turn before the train",
+   31
+  ],
+  [
+   635.24,
+   "fair with the giant wheel",
+   "red ball bounces, 11 to 20 jump out of it in two rows: tomorrow's song",
+   33
+  ],
+  [
+   640.81,
+   "fair with the giant wheel",
+   "Moti hops on the big subscribe button, Chinki calls us",
+   35
+  ],
+  [
+   644.71,
+   "fair with the giant wheel",
+   "train leaves the fair, all wave goodbye",
+   24
+  ],
+  [
+   648.11,
+   "logo",
+   "Tinkitots logo and subscribe button",
+   0
+  ]
+ ],
+ "drive_file": "Dibba Kahan Gaya Train Song and Hindi Rhymes.mp4",
+ "thumb_file": "Dibba Kahan Gaya Train Song and Hindi Rhymes thumbnail.jpg",
+ "skills": {
+  "animation-director": "wind-up before every start of the train (brake, lean, puff), wagons arrive late one after the other, hops with squash and settle, quiet search part before the click of the wagon as the peak, one camera move per sung line",
+  "3d-scene-keywords": "1 engine, wagons, station, windmills, arched stone bridge and giant wheel modelled in code; 2 lacquer, brass, wood and stone surfaces; 3 instanced tulips, lavender, leaves, grass; 4 soft fitted shadows; 5 stream under the bridge with moving ripples; 6 bulbs round the picture board and lamps; 7 steam, stars, snow, leaves, confetti; 8 bloom and a grade per place",
+  "realistic-3d-scene": "displaced hills and meadow, alpha-cut blossom and autumn leaves lit from behind, wind in flowers, planar water reflection bent by ripples, pale haze on the far hills",
+  "make-3d-look-real-v2": "CC0 scanned wood, stone, plaster and soil through ph_prep.py, sky-matched sun, contact shadows and film grade; its own vehicle script does not fit a toy train, so its ten words were applied by hand",
+  "others": "tinkitots-3d-cast, tinkitots-cartoon-short, video-sound-kit (283 placed real CC0 sounds in the new film), pixelfx-video (read; own 3D particles fit better), video-check"
+ },
+ "tags": [
+  "chhuk chhuk rail",
+  "train song hindi",
+  "rail gadi cartoon",
+  "hindi rhymes collection",
+  "Tinkitots",
+  "hindi cartoon",
+  "kids cartoon",
+  "cartoon for kids",
+  "hindi rhymes",
+  "nursery rhymes",
+  "nursery rhymes in hindi",
+  "kids songs",
+  "bacchon ke gane",
+  "bacchon ka cartoon",
+  "balgeet",
+  "cartoon video",
+  "baby songs",
+  "hindi rhymes cartoon",
+  "बच्चों के गाने",
+  "preschool learning",
+  "hindi poem for kids",
+  "3d cartoon",
+  "baby cartoon",
+  "hindi cartoon video",
+  "rhymes in hindi",
+  "hindi rhymes for kids",
+  "toddler learning",
+  "kids video"
+ ],
+ "tags_chars": 497,
+ "tags_research": [
+  {
+   "tag": "chhuk chhuk rail",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "train song hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "rail gadi cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi rhymes collection",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "Tinkitots",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "kids cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "cartoon for kids",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi rhymes",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "nursery rhymes",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "nursery rhymes in hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "kids songs",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "bacchon ke gane",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "bacchon ka cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "balgeet",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "cartoon video",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "baby songs",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi rhymes cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "बच्चों के गाने",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "preschool learning",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi poem for kids",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "3d cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "baby cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi cartoon video",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "rhymes in hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi rhymes for kids",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "toddler learning",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "kids video",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  }
+ ]
+}
