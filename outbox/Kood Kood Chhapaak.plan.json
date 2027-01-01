@@ -1,0 +1,662 @@
+{
+ "viewer": "a 2-6 year old who loves balls and puddles; the parent wants Hindi ginti 11 to 20",
+ "problem": "The red ball keeps hopping away and nobody can catch it",
+ "promise": "Chase the red ball and count 11 to 20 in Hindi, one splash or hop for each number",
+ "hook_spoken": "कूद कूद छपाक! लाल गेंद भागी!",
+ "hook_text": "20 तक कूदो!",
+ "cta_goal": "jump and count along, then subscribe because we jump together again tomorrow",
+ "script_scores": {
+  "hook": 9,
+  "fits_viewer": 9,
+  "clear": 9,
+  "useful": 9,
+  "specific": 8,
+  "holds_attention": 8,
+  "new": 8,
+  "cta": 8,
+  "makes_subscriber": 8,
+  "overall": 8,
+  "would_a_3_year_old_join_in": 9
+ },
+ "title": "Kood Kood Chhapaak! Ginti 11 Se 20 | Tinkitots #kids #nurseryrhymes #kidssongs #cartoon",
+ "title_format": "A",
+ "title_archetype": "A5",
+ "description": "Seekho: Kood Kood Chhapaak! Hindi ginti 11 se 20 with a runaway red ball that makes a new number pop up with every splash.\n\nThe rain has stopped and the ball will not stay still! Tinku tries to catch it with his hands, Chinki brings a basket, and somebody is hiding behind the blue sheet. Then the ball gets stuck high up on a banana leaf at 19. Will you jump with us to bring it down? Bees is the biggest splash of all!\n\nWhat your child learns: gyarah se bees tak ginti, slowly and clearly, one hop for each number, and trying again when the first try fails.\nJoin in: point to the ball, clap, call out who is hiding, jump, and count along on the hopscotch, first slow, then super fast!\n\nWith Bablu the monkey as a special guest!\n\nSong and music made with AI tools. Pictures and animation made in code by Tinkitots.\n\n#ginti #countingsong #Tinkitots #Animation #Baby #3DAnimation #KidsVideo #KidsLearning #Children #CartoonVideo #FunnyCartoon #KidsCartoon #PreschoolLearning #BabySongs #KidsAnimation #HindiCartoon #KidsSong #FamilyFun #Preschool #ToddlerSongs #KidsEntertainment #ToddlerLearning #Poem #KidsFun #Toddlers #CartoonForKids #KidsEducation #3DCartoon #BabyVideos #Rhymes #SingAlong #KidsMusic #PreschoolSongs #ForKids #FunLearning #HindiRhymes #ChildrenSongs #KidsRhymes #AnimatedCartoon #ChildrensMusic #LearnWithFun #SongsForKids #HindiPoem #Balgeet #RhymesForKids #BabyCartoon",
+ "topic_tags": [
+  "ginti 11 se 20",
+  "hindi counting song",
+  "kood kood chhapaak",
+  "ginti song for kids"
+ ],
+ "topic_hashtags": [
+  "#ginti",
+  "#countingsong"
+ ],
+ "hook_formula": "TT-H3",
+ "thumb_idea": "On the chalk stapu under the rainbow: Bablu in mid-jump, big surprised face left, the laughing red ball lower right, splash between them",
+ "thumb_words": "20 तक कूदो!",
+ "thumb_template": "T4",
+ "category_id": 27,
+ "playlists": [
+  "PLEnqXatwuqSU",
+  "PLXRRIQcwW7X8"
+ ],
+ "playlist_names": [
+  "Seekho",
+  "Gaane"
+ ],
+ "series": "Seekho",
+ "song": "owner-song",
+ "song_note": "owner's RaoMusic take 71c31bae-3cc6-4d24-9ae6-fb14084e8da2 (29 Dec 2026, 224.8 s), used because it is his newest and has every verse; 141.15-152.40 s cut out on the beat because three lines were sung twice; the spoken 'fast count' is not sung in the take, so it was put in at 172.8 s (13.1 s): the spoken line in the child clone voice, the numbers from the song's own singers 1.4x faster over the song's own band; music tail after 202.8 s cut",
+ "music_style": "retro rock and roll swing, 128 BPM, upright bass, twangy guitar, brass",
+ "hero": "big shiny red ball with a happy face",
+ "story_type": "chase: a toy that runs away, three tries, stuck up high, freed by jumping together",
+ "lesson": "एक-एक करके, आगे बढ़ो",
+ "ask_viewer": [
+  37.8,
+  64.0,
+  84.6,
+  129.7,
+  161.8,
+  174.2
+ ],
+ "guests": "Bablu (monkey friend, friends.js)",
+ "made_for_kids": true,
+ "post": "2027-01-04 10:00 IST",
+ "length_note": "3:44 with the 4 s logo sting",
+ "shots": [
+  [
+   0,
+   "green park after the rain",
+   "jump, jump, big splash round the red ball",
+   36
+  ],
+  [
+   4.0,
+   "green park after the rain",
+   "run after the ball that hops away through the puddles",
+   39
+  ],
+  [
+   7.75,
+   "green park after the rain",
+   "jump and splash dance, camera circling",
+   36
+  ],
+  [
+   11.5,
+   "green park after the rain",
+   "punch the air as 11 to 20 pop up in an arc, clap and whirl",
+   30
+  ],
+  [
+   15.25,
+   "green park after the rain",
+   "walk in under the umbrella, feel no rain, throw it away and jump",
+   38
+  ],
+  [
+   19.0,
+   "green park after the rain",
+   "Tinku throws the ball high and misses it",
+   35
+  ],
+  [
+   22.75,
+   "green park after the rain",
+   "ball lands in the puddle, 11 leaps out, all jump",
+   29
+  ],
+  [
+   26.5,
+   "green park after the rain",
+   "Moti gets splashed, shakes himself dry, 12",
+   32
+  ],
+  [
+   30.25,
+   "green park after the rain",
+   "Tinku grabs the wet ball, it shoots out of his hands, 13",
+   35
+  ],
+  [
+   34.0,
+   "green park after the rain",
+   "wriggle like fishes while the ball skims past",
+   40
+  ],
+  [
+   37.75,
+   "green park after the rain",
+   "Chinki asks us where the ball went, both search",
+   44
+  ],
+  [
+   42.0,
+   "green park after the rain",
+   "ball peeps out behind Tinku, we point",
+   42
+  ],
+  [
+   45.27,
+   "green park after the rain",
+   "Tinku points, praises us, everybody runs after it",
+   40
+  ],
+  [
+   49.0,
+   "potters' lane",
+   "run into the lane past walls of painted pots",
+   25
+  ],
+  [
+   52.75,
+   "potters' lane",
+   "ball plays a tune on four pots, 14, kids sway",
+   30
+  ],
+  [
+   56.5,
+   "potters' lane",
+   "Chinki runs with her basket",
+   38
+  ],
+  [
+   60.25,
+   "potters' lane",
+   "ball drops into the basket and springs out, 15",
+   31
+  ],
+  [
+   64.0,
+   "potters' lane",
+   "Tinku asks us to clap for the ball",
+   45
+  ],
+  [
+   65.9,
+   "potters' lane",
+   "clap and bounce, ball hops between them",
+   35
+  ],
+  [
+   67.5,
+   "potters' lane",
+   "all clap to us on four beats, time to clap along",
+   43
+  ],
+  [
+   69.367,
+   "field of drying sheets",
+   "run in between the hanging sheets",
+   27
+  ],
+  [
+   73.367,
+   "field of drying sheets",
+   "lost, they turn and peer among the sheets",
+   43
+  ],
+  [
+   77.117,
+   "field of drying sheets",
+   "tiptoe to the blue sheet that shakes, 16",
+   41
+  ],
+  [
+   80.867,
+   "field of drying sheets",
+   "Tinku tugs a white tail under the sheet, only Moti slides out, 17",
+   36
+  ],
+  [
+   84.617,
+   "field of drying sheets",
+   "Chinki whispers to us: who is behind it? a curly tail wiggles",
+   41
+  ],
+  [
+   88.36666666666666,
+   "field of drying sheets",
+   "close on the curly tail, Moti sniffs, time to answer",
+   38
+  ],
+  [
+   90.25,
+   "field of drying sheets",
+   "Bablu bursts out with the ball on his head",
+   36
+  ],
+  [
+   93.75,
+   "field of drying sheets",
+   "jump and splash dance with Bablu",
+   36
+  ],
+  [
+   97.75,
+   "field of drying sheets",
+   "all run after the ball past the sheets",
+   42
+  ],
+  [
+   101.25,
+   "banana garden",
+   "jump and splash dance under the banana leaves",
+   37
+  ],
+  [
+   105.25,
+   "banana garden",
+   "count dance, one big number at a time bounces in from 11 to 20",
+   30
+  ],
+  [
+   109.0,
+   "banana garden",
+   "Bablu runs ahead with an armful of bananas",
+   31
+  ],
+  [
+   112.75,
+   "banana garden",
+   "Bablu throws the bananas up and leaps for the ball",
+   35
+  ],
+  [
+   116.5,
+   "banana garden",
+   "ball lands on a high leaf and rocks, 18",
+   23
+  ],
+  [
+   120.25,
+   "banana garden",
+   "camera glides from the laughing ball down to reaching hands, 19",
+   32
+  ],
+  [
+   124.0,
+   "banana garden",
+   "all look up, chins on hands",
+   38
+  ],
+  [
+   126.95,
+   "banana garden",
+   "Chinki shrugs, Tinku gets an idea and hops",
+   36
+  ],
+  [
+   129.65,
+   "banana garden",
+   "Tinku asks us to get up and jump too",
+   42
+  ],
+  [
+   132.75,
+   "banana garden",
+   "all jump on the beat, water shakes",
+   36
+  ],
+  [
+   135.05,
+   "banana garden",
+   "ground thumps, the tall plant rocks",
+   24
+  ],
+  [
+   137.95,
+   "banana garden",
+   "ball laughs, calls and slides off the leaf",
+   0
+  ],
+  [
+   140.95,
+   "banana garden",
+   "ball falls, biggest splash, 20, everyone jumps",
+   26
+  ],
+  [
+   144.85,
+   "playground under the rainbow",
+   "rainbow opens, they point and bounce",
+   28
+  ],
+  [
+   148.5,
+   "playground under the rainbow",
+   "hold up big chalks and hop",
+   31
+  ],
+  [
+   152.15,
+   "playground under the rainbow",
+   "crouch and draw ten hopping boxes along the ground",
+   32
+  ],
+  [
+   155.95,
+   "playground under the rainbow",
+   "Bablu shows us to go slowly",
+   43
+  ],
+  [
+   159.45,
+   "playground under the rainbow",
+   "practice hops before the first box",
+   29
+  ],
+  [
+   161.75,
+   "playground under the rainbow",
+   "hop on 11 and 12",
+   30
+  ],
+  [
+   164.65,
+   "playground under the rainbow",
+   "hop on 13, 14 and 15",
+   31
+  ],
+  [
+   167.5,
+   "playground under the rainbow",
+   "hop on 16, 17 and 18",
+   29
+  ],
+  [
+   170.45,
+   "playground under the rainbow",
+   "hop on 19 and 20",
+   24
+  ],
+  [
+   172.8,
+   "playground under the rainbow",
+   "Chinki to us: now the fastest, you say it too, ready?",
+   40
+  ],
+  [
+   176.0,
+   "playground under the rainbow",
+   "bend down on the start line, drum beats",
+   28
+  ],
+  [
+   178.2,
+   "playground under the rainbow",
+   "fast hopping run on 11 to 15, camera low beside them",
+   27
+  ],
+  [
+   181.56,
+   "playground under the rainbow",
+   "from the front: 16 to 20, all jump up, confetti",
+   25
+  ],
+  [
+   185.933,
+   "green park after the rain",
+   "jump and splash dance in the puddle",
+   28
+  ],
+  [
+   189.683,
+   "green park after the rain",
+   "toss the ball from head to head",
+   25
+  ],
+  [
+   191.283,
+   "green park after the rain",
+   "aeroplane run after the ball",
+   37
+  ],
+  [
+   194.983,
+   "green park after the rain",
+   "jump and splash dance with hearts",
+   37
+  ],
+  [
+   198.933,
+   "green park after the rain",
+   "count dance under the arc of numbers, whirl, confetti",
+   26
+  ],
+  [
+   202.883,
+   "playground under the rainbow",
+   "step by step towards us with 11 to 14, the lesson",
+   32
+  ],
+  [
+   206.783,
+   "playground under the rainbow",
+   "Tinku and a toy auto hiccup: tomorrow's song",
+   32
+  ],
+  [
+   210.683,
+   "playground under the rainbow",
+   "Chinki taps towards us to subscribe",
+   42
+  ],
+  [
+   214.183,
+   "playground under the rainbow",
+   "last splashes, wave goodbye",
+   28
+  ],
+  [
+   219.65,
+   "logo",
+   "Tinkitots logo and subscribe button",
+   0
+  ]
+ ],
+ "drive_file": "Kood Kood Chhapaak.mp4",
+ "thumb_file": "Kood Kood Chhapaak thumbnail.jpg",
+ "skills": {
+  "animation-director": "direction sheet in brief.md: feeling glee, quiet beat 2:00-2:05 before the group jump, peak = 20 splash; crouch before every hop, squash and stretch on the ball, eased camera per line, pose jumps found and blended over 0.2 s",
+  "3d-scene-keywords": "1 procedural pots, awnings, banana plants, slide, topiary; 2 PBR surfaces with scans, glossy ball and boots; 3 instanced leaves, bananas, grass, flowers; 4 fitted soft shadows; 5 mirror puddles with ripple rings from every splash; 6 glowing park lamps; 7 drops, confetti, petals; 8 bloom and grade per place",
+  "realistic-3d-scene": "displaced ground and hills, own drawn leaf, cloth and mural textures, torn-edge banana leaves lit from behind, wind in leaves and hanging sheets, planar reflection bent by moving ripples, haze on far hills",
+  "make-3d-look-real-v2": "CC0 scans through ph_prep.py on brick path, cobbles, soil, wood, plaster and roof tiles, sky-matched light, contact shadows (ambient occlusion), film grade; its vehicle script does not fit, so its ten words were applied by hand",
+  "others": "tinkitots-3d-cast, tinkitots-cartoon-short, video-sound-kit (47 real CC0 sounds), pixelfx-video (read; own 3D particles fit better), video-check"
+ },
+ "tags": [
+  "ginti 11 se 20",
+  "hindi counting song",
+  "kood kood chhapaak",
+  "ginti song for kids",
+  "Tinkitots",
+  "hindi cartoon",
+  "kids cartoon",
+  "cartoon for kids",
+  "hindi rhymes",
+  "nursery rhymes",
+  "nursery rhymes in hindi",
+  "kids songs",
+  "bacchon ke gane",
+  "bacchon ka cartoon",
+  "balgeet",
+  "cartoon video",
+  "baby songs",
+  "hindi rhymes for babies",
+  "cartoon video song",
+  "balgeet cartoon hindi",
+  "kids cartoon hindi",
+  "kids learning videos",
+  "hindi cartoon new",
+  "baby cartoon hindi",
+  "बच्चों का कार्टून",
+  "बाल गीत",
+  "3d cartoon video"
+ ],
+ "tags_chars": 493,
+ "tags_research": [
+  {
+   "tag": "ginti 11 se 20",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi counting song",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "kood kood chhapaak",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "ginti song for kids",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "Tinkitots",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "kids cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "cartoon for kids",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi rhymes",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "nursery rhymes",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "nursery rhymes in hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "kids songs",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "bacchon ke gane",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "bacchon ka cartoon",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "balgeet",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "cartoon video",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "baby songs",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi rhymes for babies",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "cartoon video song",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "balgeet cartoon hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "kids cartoon hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "kids learning videos",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "hindi cartoon new",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "baby cartoon hindi",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "बच्चों का कार्टून",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "बाल गीत",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  },
+  {
+   "tag": "3d cartoon video",
+   "volume": "suggest",
+   "competition": null,
+   "source": "category-list"
+  }
+ ]
+}
